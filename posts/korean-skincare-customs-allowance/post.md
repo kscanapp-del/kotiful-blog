@@ -139,7 +139,7 @@ Your receipts do two jobs. In Korea, they're how you claim the VAT refund (see o
 
 Two more pages to plan the haul itself: the [Olive Young shopping list](/guides/olive-young-shopping-list) and our guide to [Seoul beauty shopping](/guides/seoul-beauty-shopping).
 
-Your allowance is finite, so spend it on things that suit your skin. In the store, [Kotiful](https://kotiful.app/?utm_source=blog&utm_medium=organic&utm_campaign=korean-skincare-customs-allowance) reads Korean skincare labels with your iPhone camera and shows the ingredients in English, scored for your skin, with the Olive Young price.
+Your allowance is finite, so spend it on things that suit your skin. In the store, [Kotiful](https://kotiful.app/?utm_source=blog&utm_medium=organic&utm_campaign=korean-skincare-customs-allowance) scans Korean skincare products with your iPhone camera and shows the ingredients in English, scored for your skin, with the Olive Young price.
 
 ## FAQ
 
@@ -157,6 +157,6 @@ No. The refund is Korea's VAT coming back to you. Your home allowance is a separ
 
 ## Spend your allowance on the right products
 
-Scan Korean labels in store before they go in the basket. [Kotiful](https://kotiful.app/?utm_source=blog&utm_medium=organic&utm_campaign=korean-skincare-customs-allowance) covers about 11,000 Olive Young skincare products: English ingredients, a skin-fit score and the price in USD and KRW. First 5 scans free, no account; the Trip Pass ($19.99) gives 50 scans over 7 days. iPhone only, not affiliated with Olive Young. [Get it on the App Store](https://apps.apple.com/app/id6840226253).
+Scan Korean products in store before they go in the basket. [Kotiful](https://kotiful.app/?utm_source=blog&utm_medium=organic&utm_campaign=korean-skincare-customs-allowance) covers about 11,000 Olive Young skincare products: English ingredients, a skin-fit score and the price in USD and KRW. First 5 scans free, no account; the Trip Pass ($19.99) gives 50 scans over 7 days. iPhone only, not affiliated with Olive Young. [Get it on the App Store](https://apps.apple.com/app/id6840226253).
 
 *Allowances checked December 2026 on the official pages linked above. Re-check before you travel: rules and amounts change.*

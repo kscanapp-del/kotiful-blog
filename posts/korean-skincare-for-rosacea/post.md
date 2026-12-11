@@ -117,7 +117,7 @@ A few notes that will save you time in the aisle:
 
 **"For sensitive skin" on the front isn't a check.** None of these marketing phrases guarantees the back is free of the red flags. Kotiful's [Olive Young sensitive-skin picks](/for/olive-young-sensitive-skin) and [fragrance-free moisturizers](/best/fragrance-free-korean-moisturizer) are screened from the label, which is the part that counts.
 
-This is exactly where a scanner earns its keep: if you add these seven to your avoid list in Kotiful once, the app flags matches when you point your iPhone at a Korean skincare label, instead of you squinting at 80 Hangul words in a crowded store.
+This is exactly where a scanner earns its keep: if you add these seven to your avoid list in Kotiful once, the app flags matches when you point your iPhone at a Korean skincare product, instead of you squinting at 80 Hangul words in a crowded store.
 
 ## Do "calming" K-beauty ingredients help rosacea? What the evidence says
 
@@ -156,6 +156,6 @@ This is general information, not medical advice. A dermatologist can diagnose ro
 
 ## Make the red flags automatic
 
-Memorizing ten Hangul words is doable. Checking them on every box during a two-hour Olive Young run is not. Kotiful lets you add 향료, alcohol, menthol, witch hazel or your other triggers to an avoid list once, then flags them when you scan a Korean skincare label with your iPhone, with the ingredients in English. It covers about 11,000 Olive Young skincare products (not makeup or perfume), and your first 5 scans are free with no account.
+Memorizing ten Hangul words is doable. Checking them on every product during a two-hour Olive Young run is not. Kotiful lets you add 향료, alcohol, menthol, witch hazel or your other triggers to an avoid list once, then flags them when you scan a Korean skincare product with your iPhone, with the ingredients in English. It covers about 11,000 Olive Young skincare products (not makeup or perfume), and your first 5 scans are free with no account.
 
 [Set up your avoid list in Kotiful](https://kotiful.app/skin-compatibility?utm_source=blog&utm_medium=organic&utm_campaign=korean-skincare-for-rosacea)

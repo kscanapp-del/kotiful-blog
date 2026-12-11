@@ -157,7 +157,7 @@ The full ingredient list on a Korean box is called 전성분 (*jeonseongbun*, "a
 3. **Remember the limits.** Korea caps preservatives and UV filters, so a flagged paraben still has a legal ceiling.
 4. **Patch test anything new.** How your skin reacts tells you more than any list.
 
-This is where a personal avoid list beats a shared one. In Kotiful, you add only the ingredients you want to skip, and the app flags them when you point your iPhone at a Korean skincare label.
+This is where a personal avoid list beats a shared one. In Kotiful, you add only the ingredients you want to skip, and the app flags them when you point your iPhone at a Korean skincare product.
 
 ## What does Hwahae show today?
 
@@ -173,6 +173,6 @@ This is general information, not medical advice. A dermatologist can help you wo
 
 ## Build your own avoid list
 
-The 20 caution ingredients were one book's picks in 2009. Your skin deserves its own list. In Kotiful, add the few ingredients you care about, then scan a Korean skincare label with your iPhone: you'll see every ingredient in English and a flag if anything on your list shows up. It covers about 11,000 Olive Young skincare products (skincare only, not makeup or perfume), and your first 5 scans are free with no account. Kotiful isn't affiliated with Hwahae or Olive Young and doesn't use Hwahae's list.
+The 20 caution ingredients were one book's picks in 2009. Your skin deserves its own list. In Kotiful, add the few ingredients you care about, then scan a Korean skincare product with your iPhone: you'll see every ingredient in English and a flag if anything on your list shows up. It covers about 11,000 Olive Young skincare products (skincare only, not makeup or perfume), and your first 5 scans are free with no account. Kotiful isn't affiliated with Hwahae or Olive Young and doesn't use Hwahae's list.
 
 [Set up your avoid list in Kotiful](https://kotiful.app/skin-compatibility?utm_source=blog&utm_medium=organic&utm_campaign=hwahae-20-caution-ingredients)

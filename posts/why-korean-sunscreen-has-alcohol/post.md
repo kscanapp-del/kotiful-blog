@@ -181,7 +181,7 @@ Save this for your next Olive Young run:
 5. **Look for 향료 (hyangnyo), fragrance.** The [KCIA dictionary](http://kcia.or.kr/cid/search/ingd_view.php?no=4852) lists it as Fragrance / Parfum.
 6. **Remember: listed isn't the same as "too much," or "you'll react."**
 
-Doing this on a tiny tube in Korean is the hard part. Kotiful can do the reading for you: add alcohol denat or fragrance to your avoid list, point your iPhone at the label, and it [flags the match in English](https://kotiful.app/skincare-ingredient-checker?utm_source=blog&utm_medium=organic&utm_campaign=why-korean-sunscreen-has-alcohol).
+Doing this on a tiny tube in Korean is the hard part. Kotiful can do the reading for you: add alcohol denat or fragrance to your avoid list, point your iPhone at the product, and it [flags the match in English](https://kotiful.app/skincare-ingredient-checker?utm_source=blog&utm_medium=organic&utm_campaign=why-korean-sunscreen-has-alcohol).
 
 ## Want one without alcohol?
 
@@ -200,6 +200,6 @@ No. KCIA lists cetearyl, cetyl and stearyl alcohol as separate ingredients from 
 
 ## Check the tube in your hand
 
-Holding a Korean sunscreen and can't read the back? Point your iPhone at the label and [Kotiful](https://kotiful.app/skincare-ingredient-checker?utm_source=blog&utm_medium=organic&utm_campaign=why-korean-sunscreen-has-alcohol) shows every ingredient in English, scored for your skin, and flags alcohol or fragrance if they're on your avoid list. No barcode needed, and your first 5 scans are free with no account. Kotiful covers about 11,000 Olive Young skincare products (skincare only, not makeup or perfume), runs on iPhone, and isn't affiliated with Olive Young.
+Holding a Korean sunscreen and can't read the back? Point your iPhone at the product and [Kotiful](https://kotiful.app/skincare-ingredient-checker?utm_source=blog&utm_medium=organic&utm_campaign=why-korean-sunscreen-has-alcohol) shows every ingredient in English, scored for your skin, and flags alcohol or fragrance if they're on your avoid list. No barcode needed, and your first 5 scans are free with no account. Kotiful covers about 11,000 Olive Young skincare products (skincare only, not makeup or perfume), runs on iPhone, and isn't affiliated with Olive Young.
 
 *Data as of Dec 11, 2026. Formulas change; the label in your hand is the one that counts.*

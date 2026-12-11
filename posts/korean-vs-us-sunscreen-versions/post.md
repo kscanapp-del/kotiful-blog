@@ -137,7 +137,7 @@ Two things jump out:
 1. **Round Lab's two versions aren't even the same type of sunscreen.** The Korean one uses four organic (chemical) filters; the US one is zinc oxide only.
 2. **Innisfree's Korean version changes depending on where you look.** Two retailers list different filter sets for the same product name: one shows nano zinc oxide, nano titanium dioxide, bemotrizinol, Diethylamino Hydroxybenzoyl Hexyl Benzoate and Ethylhexyl Triazone; another shows nano zinc oxide, Ethylhexyl Methoxycinnamate, Ethylhexyl Salicylate, Homosalate and bemotrizinol. Formulas get updated and regional editions exist. That's exactly why the box in your hand beats any list online.
 
-This is where an app earns its spot on your phone. If you're holding a Korean tube with a wall of Hangul on the back, [Kotiful](https://kotiful.app/skincare-ingredient-checker?utm_source=blog&utm_medium=organic&utm_campaign=korean-vs-us-sunscreen-versions) reads the label with your iPhone camera and lists every ingredient in English, so you can check the filters on that exact pack.
+This is where an app earns its spot on your phone. If you're holding a Korean tube with a wall of Hangul on the back, [Kotiful](https://kotiful.app/skincare-ingredient-checker?utm_source=blog&utm_medium=organic&utm_campaign=korean-vs-us-sunscreen-versions) scans the product with your iPhone camera and lists every ingredient in English, so you can check the filters on that exact pack.
 
 ## What changed in 2026: the FDA approves bemotrizinol
 
@@ -197,6 +197,6 @@ Olive Young says its US mall carries fewer sun care products because it complies
 
 ## Check the tube you actually own
 
-Bought a K-sunscreen online, or holding one in a Seoul store? Point your iPhone at the Korean label and [Kotiful](https://kotiful.app/skincare-ingredient-checker?utm_source=blog&utm_medium=organic&utm_campaign=korean-vs-us-sunscreen-versions) shows the full ingredient list, filters included, in English, scored for your skin. Your first 5 scans are free, no account needed. Kotiful covers about 11,000 Olive Young skincare products, works on iPhone, and isn't affiliated with Olive Young. Need the words on the box translated too? See [Korean skincare translation](/korean-skincare-translation).
+Bought a K-sunscreen online, or holding one in a Seoul store? Point your iPhone at the product and [Kotiful](https://kotiful.app/skincare-ingredient-checker?utm_source=blog&utm_medium=organic&utm_campaign=korean-vs-us-sunscreen-versions) shows the full ingredient list, filters included, in English, scored for your skin. Your first 5 scans are free, no account needed. Kotiful covers about 11,000 Olive Young skincare products, works on iPhone, and isn't affiliated with Olive Young. Need the words on the product translated too? See [Korean skincare translation](/korean-skincare-translation).
 
 *Facts checked December 2026. Formulas and rules change; check the label and the official pages before you buy.*

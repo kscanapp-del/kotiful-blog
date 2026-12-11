@@ -135,7 +135,7 @@ For a short trip, put your energy here instead:
 1. **Tax refund.** Show your passport and get VAT back on receipts of 15,000 won or more. See the [step-by-step tax refund guide](/blog/olive-young-tax-refund).
 2. **Sale timing.** Olive Young's big sales change what's discounted. Our [Olive Young sale guide](/guides/olive-young-sale-guide) has the calendar.
 3. **A plan for the store.** If it's your first visit, read [first time at Olive Young](/guides/olive-young-first-time) before you go.
-4. **Buying the right thing.** A discount on a product that doesn't suit your skin is still money lost. When the box is all Hangul, [Kotiful](https://kotiful.app/?utm_source=blog&utm_medium=organic&utm_campaign=olive-young-membership-for-tourists) reads the label with your iPhone camera and shows the ingredients in English.
+4. **Buying the right thing.** A discount on a product that doesn't suit your skin is still money lost. When the product is all Hangul, [Kotiful](https://kotiful.app/?utm_source=blog&utm_medium=organic&utm_campaign=olive-young-membership-for-tourists) scans the product with your iPhone camera and shows the ingredients in English.
 
 **When membership is worth it:** if you'll keep buying online after the trip. Live outside the US? Global's free tier costs nothing and the app bonus is decent. Live in the US? The US program's points work in US stores and online for two years.
 
@@ -155,6 +155,6 @@ No. The tax refund depends on your passport, your stay and the receipt amount.
 
 ## The membership that matters is your skin
 
-Membership saves a little; buying the right product saves more. Scan an Olive Young skincare box for English ingredients and a skin-fit score with [Kotiful](https://kotiful.app/?utm_source=blog&utm_medium=organic&utm_campaign=olive-young-membership-for-tourists). It covers about 11,000 Olive Young skincare products and shows the price in USD and KRW. First 5 scans free, no account; the Trip Pass ($19.99) gives you 50 scans for 7 days. iPhone only, not affiliated with Olive Young. [Get it on the App Store](https://apps.apple.com/app/id6840226253).
+Membership saves a little; buying the right product saves more. Scan an Olive Young skincare product for English ingredients and a skin-fit score with [Kotiful](https://kotiful.app/?utm_source=blog&utm_medium=organic&utm_campaign=olive-young-membership-for-tourists). It covers about 11,000 Olive Young skincare products and shows the price in USD and KRW. First 5 scans free, no account; the Trip Pass ($19.99) gives you 50 scans for 7 days. iPhone only, not affiliated with Olive Young. [Get it on the App Store](https://apps.apple.com/app/id6840226253).
 
 *Membership rules checked December 2026 on Olive Young's own pages. Olive Young says its programs can change; check before you rely on a tier or coupon.*

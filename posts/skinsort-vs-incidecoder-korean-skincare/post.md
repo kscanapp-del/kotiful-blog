@@ -135,16 +135,16 @@ CosDNA is a product and ingredient database known for rating each ingredient for
 
 - **Version drift.** The same name can hide several formulas. INCIDecoder showed three entries named "Aestura Atobarrier 365 Cream" and multiple Anua and Torriden entries.
 - **Korea-first products.** Our Sooryehan cream, sold on Korean retail sites, wasn't on either site we could check.
-- **Korean-only labels.** These are English-language databases. If all you have is a Hangul box, you have to find the English name first.
+- **Korean-only labels.** These are English-language databases. If all you have is a product labeled only in Hangul, you have to find the English name first.
 
 ![Checklist: how to use each ingredient database well](card-1.png)
 
 ## Where Kotiful fits (disclosure: it's ours)
 
-We make Kotiful, so take this section with that in mind. It's a different approach, not a database. You point an iPhone camera at the Korean label itself, and it reads the ingredients in English and scores them for your skin. It covers skincare (not makeup or perfume) and about 11,000 Olive Young skincare products. If you want our longer side-by-side with one of these sites, see [Kotiful vs INCIDecoder](/compare/kotiful-vs-incidecoder) or the [compare hub](/compare).
+We make Kotiful, so take this section with that in mind. It's a different approach, not a database. You point an iPhone camera at the product itself, and it reads the ingredients in English and scores them for your skin. It covers skincare (not makeup or perfume) and about 11,000 Olive Young skincare products. If you want our longer side-by-side with one of these sites, see [Kotiful vs INCIDecoder](/compare/kotiful-vs-incidecoder) or the [compare hub](/compare).
 
 ## Which should you use?
 
-Use SkinSort to shortlist, INCIDecoder to understand, and the label on your box to decide. If you're shopping in Korea, or the box only speaks Hangul, our [Korean skincare ingredient checker guide](/for/korean-skincare-ingredient-checker) shows how to read a list on the spot.
+Use SkinSort to shortlist, INCIDecoder to understand, and the product in your hand to decide. If you're shopping in Korea, or the box only speaks Hangul, our [Korean skincare ingredient checker guide](/for/korean-skincare-ingredient-checker) shows how to read a list on the spot.
 
-And when it's just you, a shelf and a Korean label, [try Kotiful's ingredient checker](https://kotiful.app/skincare-ingredient-checker?utm_source=blog&utm_medium=organic&utm_campaign=skinsort-vs-incidecoder-korean-skincare). Your first 5 scans are free.
+And when it's just you, a shelf and a Korean product, [try Kotiful's ingredient checker](https://kotiful.app/skincare-ingredient-checker?utm_source=blog&utm_medium=organic&utm_campaign=skinsort-vs-incidecoder-korean-skincare). Your first 5 scans are free.

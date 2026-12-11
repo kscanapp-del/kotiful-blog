@@ -130,7 +130,7 @@ For products, look for "noncomedogenic" and keep the routine short. Our [acne-pr
 
 Look for the "Normal-to-Dry" versions where a brand makes them, or a two-step 스킨 + 로션 routine instead of a single light all-in-one.
 
-Not sure which box on the shelf fits your skin? This is where a scan helps: Kotiful reads the Korean label in English and scores the ingredients for your skin type, so you're not stuck comparing two near-identical bottles by their bottle color.
+Not sure which box on the shelf fits your skin? This is where a scan helps: Kotiful scans the product, shows the ingredients in English and scores them for your skin type, so you're not stuck comparing two near-identical bottles by their bottle color.
 
 ## Sunscreen for men: stick, cream or tone-up?
 
@@ -177,4 +177,4 @@ This is general information, not medical advice. If shaving bumps, acne or a ras
 
 올인원 is all-in-one. 스킨 is toner, 로션 is lotion. Check the back for alcohol if you're oily and 향료 if you shave. Wear SPF 30+ with a PA rating, and carry a stick.
 
-When the box in your hand is all Hangul, [scan it with Kotiful](https://kotiful.app/skincare-scanner?utm_source=blog&utm_medium=organic&utm_campaign=olive-young-for-men): English ingredients and a score for your skin type in seconds. It's for iPhone, it reads skincare labels (not cologne), and the first 5 scans are free.
+When the box in your hand is all Hangul, [scan the product with Kotiful](https://kotiful.app/skincare-scanner?utm_source=blog&utm_medium=organic&utm_campaign=olive-young-for-men): English ingredients and a score for your skin type in seconds. It's for iPhone, it works on skincare products (not cologne), and the first 5 scans are free.

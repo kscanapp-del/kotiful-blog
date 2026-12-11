@@ -131,7 +131,7 @@ If you're avoiding fish-derived ingredients, Sodium DNA isn't the only word to w
 
 The quick rule: scan the Korean list for **디엔에이** (DNA) and **연어** (salmon). Either one means fish-derived ingredients are worth asking about.
 
-This is where a scanner saves time. Put Sodium DNA or salmon-derived ingredients on your Kotiful avoid list, and the app flags them when you point your iPhone at a Korean skincare label, ingredients shown in English.
+This is where a scanner saves time. Put Sodium DNA or salmon-derived ingredients on your Kotiful avoid list, and the app flags them when you point your iPhone at a Korean skincare product, ingredients shown in English.
 
 ![Myth vs fact card: what the sources say about PDRN](card-myth-fact.webp)
 
@@ -151,6 +151,6 @@ This is general information, not medical advice. A dermatologist or allergist ca
 
 ## Check every PDRN label in seconds
 
-PDRN products are everywhere at Olive Young right now, and most of them don't say "PDRN" where it counts. Kotiful reads the Korean ingredient list for you: scan a skincare label with your iPhone, see every ingredient in English, and get a flag if anything on your avoid list, from Sodium DNA to salmon egg extract, shows up. It covers about 11,000 Olive Young skincare products (skincare only, not makeup or perfume), and your first 5 scans are free with no account.
+PDRN products are everywhere at Olive Young right now, and most of them don't say "PDRN" where it counts. Kotiful does the reading for you: scan a skincare product with your iPhone, see every ingredient in English, and get a flag if anything on your avoid list, from Sodium DNA to salmon egg extract, shows up. It covers about 11,000 Olive Young skincare products (skincare only, not makeup or perfume), and your first 5 scans are free with no account.
 
 [Add PDRN to your avoid list in Kotiful](https://kotiful.app/skin-compatibility?utm_source=blog&utm_medium=organic&utm_campaign=is-pdrn-safe)

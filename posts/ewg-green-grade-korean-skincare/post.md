@@ -156,12 +156,12 @@ And Korean apps? In a survey for a 2021 Korean master's thesis, Hwahae's feature
 2. **Check your own few ingredients.** Instead of trusting a color, look for the two or three ingredients that matter for *your* skin. For many sensitive-skin shoppers that's fragrance (향료, *hyangnyo*).
 3. **Look for Korea's own marks.** The [functional cosmetic box (기능성화장품)](/blog/korean-functional-cosmetics-meaning) means the product's function, such as brightening, wrinkle improvement or UV protection, was reviewed by or reported to MFDS. For the other claim words on Korean packs, such as 약산성 (weakly acidic) and 저자극 (low irritation), see our [label claims guide](/for/korean-skincare-label-claims).
 
-This is the moment a scanner helps: point Kotiful at the Korean ingredient list, and you get every ingredient in English, checked against your own avoid list, whatever the front of the box says.
+This is the moment a scanner helps: point Kotiful at the product, and you get every ingredient in English, checked against your own avoid list, whatever the front of the box says.
 
 This is general information, not medical advice. A dermatologist can help if you're not sure which ingredients your skin should avoid.
 
 ## Skip the badge, read the list
 
-An EWG badge tells you what a brand wants you to notice. The ingredient list tells you what's in the bottle. Point your iPhone at a Korean skincare label and Kotiful shows each ingredient in English, scored for your skin and checked against your avoid list. It covers about 11,000 Olive Young skincare products (skincare only, not makeup or perfume), and your first 5 scans are free with no account.
+An EWG badge tells you what a brand wants you to notice. The ingredient list tells you what's in the bottle. Point your iPhone at a Korean skincare product and Kotiful shows each ingredient in English, scored for your skin and checked against your avoid list. It covers about 11,000 Olive Young skincare products (skincare only, not makeup or perfume), and your first 5 scans are free with no account.
 
 [Translate a Korean ingredient list with Kotiful](https://kotiful.app/korean-skincare-translation?utm_source=blog&utm_medium=organic&utm_campaign=ewg-green-grade-korean-skincare)

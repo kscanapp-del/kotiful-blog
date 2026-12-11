@@ -124,7 +124,7 @@ So a 미백 product is making a claim about dark spots and uneven tone. It is no
 
 Which ingredients usually do the work? A [2017 ChemLinked summary](https://cosmetic.chemlinked.com/expert-article/detailing-korean-functional-cosmetic-registration) of MFDS-notified ingredients lists names you'll recognize: [niacinamide](/ingredients/niacinamide), [arbutin](/ingredients/arbutin), ascorbyl glucoside and licorice extract for brightening, and [adenosine](/ingredients/adenosine) and retinol for wrinkles. The notified list is updated over time, so treat that as examples, not the full current list. [Glutathione](/ingredients/glutathione) gets marketed as a brightener too, but don't assume it's the reason a product carries the 미백 box.
 
-If you're standing in the aisle and the box is all Hangul, this is the moment a translation helps more than guessing. Kotiful reads the Korean ingredient list with your iPhone camera and shows it in English, so you can see which actives sit behind the claim.
+If you're standing in the aisle and the product is all Hangul, this is the moment a translation helps more than guessing. Point your iPhone camera at the product and Kotiful shows the ingredient list in English, so you can see which actives sit behind the claim.
 
 ## What about sunscreen? The 자외선 차단 line
 
@@ -175,4 +175,4 @@ That's also why the Korean and US versions of the "same" product can differ. If 
 - The box doesn't measure strength, fragrance or fit for your skin.
 - "의약품이 아님" means "not a medicine," and the law requires it on four categories.
 
-Next time you're holding a box you can't read, [point Kotiful at the label](https://kotiful.app/korean-skincare-translation?utm_source=blog&utm_medium=organic&utm_campaign=korean-functional-cosmetics-meaning). It reads the Korean ingredient list in English, scores the ingredients for your skin and flags anything on your avoid list. It works on iPhone, for skincare labels, and your first 5 scans are free.
+Next time you're holding a product you can't read, [point Kotiful at the product](https://kotiful.app/korean-skincare-translation?utm_source=blog&utm_medium=organic&utm_campaign=korean-functional-cosmetics-meaning). It shows the Korean ingredient list in English, scores the ingredients for your skin and flags anything on your avoid list. It works on iPhone, for skincare products, and your first 5 scans are free.

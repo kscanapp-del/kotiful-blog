@@ -153,7 +153,7 @@ Korean names are from the [KCIA ingredient dictionary](https://kcia.or.kr/cid/se
 
 **3. Essential oils and plant extracts.** This is the part "natural" marketing glosses over. The [FDA notes](https://www.fda.gov/cosmetics/cosmetic-ingredients/fragrances-cosmetics) that "there is no regulatory definition for 'essential oils'" and that "the law treats ingredients from plants the same as those from any other source." Among our 131 gentle-name products, 28 list an essential oil.
 
-This is where a scanner earns its place. If fragrance is something you avoid, add it to your avoid list in [Kotiful](https://kotiful.app/korean-skincare-translation?utm_source=blog&utm_medium=organic&utm_campaign=low-irritation-korean-skincare-fragrance), point your iPhone at the Korean label, and it flags the match even when the front of the box says 저자극.
+This is where a scanner earns its place. If fragrance is something you avoid, add it to your avoid list in [Kotiful](https://kotiful.app/korean-skincare-translation?utm_source=blog&utm_medium=organic&utm_campaign=low-irritation-korean-skincare-fragrance), point your iPhone at the product, and it flags the match even when the front of the box says 저자극.
 
 ## How to check a Korean label for fragrance in 10 seconds
 
@@ -206,6 +206,6 @@ Fewer fragrance ingredients means fewer chances to react to fragrance, which is 
 
 ## Read the back, in English
 
-Standing in Olive Young with a 저자극 box and no idea what's on the back? Point your iPhone at the Korean label and [Kotiful](https://kotiful.app/korean-skincare-translation?utm_source=blog&utm_medium=organic&utm_campaign=low-irritation-korean-skincare-fragrance) shows every ingredient in English, scored for your skin, and flags anything on your avoid list, fragrance included. No barcode needed, and your first 5 scans are free with no account. Kotiful covers about 11,000 Olive Young skincare products (skincare only, not makeup or perfume), runs on iPhone, and isn't affiliated with Olive Young.
+Standing in Olive Young with a 저자극 box and no idea what's on the back? Point your iPhone at the product and [Kotiful](https://kotiful.app/korean-skincare-translation?utm_source=blog&utm_medium=organic&utm_campaign=low-irritation-korean-skincare-fragrance) shows every ingredient in English, scored for your skin, and flags anything on your avoid list, fragrance included. No barcode needed, and your first 5 scans are free with no account. Kotiful covers about 11,000 Olive Young skincare products (skincare only, not makeup or perfume), runs on iPhone, and isn't affiliated with Olive Young.
 
 *Data as of Dec 11, 2026. Formulas change; the label in your hand is the one that counts.*

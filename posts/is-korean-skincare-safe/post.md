@@ -151,7 +151,7 @@ Those versions can differ. Consumer Reports [tested six sunscreens](https://www.
 
 At the US border, the FDA says imported cosmetics are [subject to examination](https://www.fda.gov/cosmetics/cosmetics-international-activities/cosmetics-importers) by Customs and Border Protection, and products that appear adulterated or misbranded can be refused. It also notes that not every shipment is inspected.
 
-If the box you're holding is the Korean version, the full ingredient list is there, just in Hangul. Kotiful reads it with your iPhone camera, shows the ingredients in English and checks them against your own avoid list.
+If the box you're holding is the Korean version, the full ingredient list is there, just in Hangul. Point your iPhone camera at the product and Kotiful shows the ingredients in English and checks them against your own avoid list.
 
 ## So, is Korean skincare safe?
 
@@ -161,4 +161,4 @@ What no system does is tell you whether a product suits you. That depends on you
 
 This is general information, not medical advice. If you have allergies, a skin condition or a reaction to a product, a dermatologist can help you work out which ingredients to avoid.
 
-Regulators set the floor; your skin sets the rules. [Scan the Korean label with Kotiful](https://kotiful.app/skincare-ingredient-checker?utm_source=blog&utm_medium=organic&utm_campaign=is-korean-skincare-safe) and check it against your own avoid list. It's for iPhone, it reads skincare labels, and your first 5 scans are free.
+Regulators set the floor; your skin sets the rules. [Scan the product with Kotiful](https://kotiful.app/skincare-ingredient-checker?utm_source=blog&utm_medium=organic&utm_campaign=is-korean-skincare-safe) and check it against your own avoid list. It's for iPhone, it works on skincare products, and your first 5 scans are free.

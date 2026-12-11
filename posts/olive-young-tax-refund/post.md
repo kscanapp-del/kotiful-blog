@@ -131,7 +131,7 @@ The fix for Day 1 is easy: add one more item to reach 15,000 won, or wait and bu
 
 Tax refund stacks with whatever price you actually pay, so timing your trip around a sale helps twice. Our [Olive Young sale guide](/guides/olive-young-sale-guide) covers when the big sales run. If it's your first visit, [first time at Olive Young](/guides/olive-young-first-time) walks you through the store itself, and our [Myeongdong Olive Young guide](/guides/myeongdong-olive-young) helps you pick a branch. Planning more than one stop? See [Seoul beauty shopping](/guides/seoul-beauty-shopping).
 
-Before you queue, one practical tip: the tax refund saves you a few percent, but buying the wrong product costs you 100%. If a box is all Hangul, [Kotiful](https://kotiful.app/?utm_source=blog&utm_medium=organic&utm_campaign=olive-young-tax-refund) reads the label with your iPhone camera and tells you in English what's inside and how it fits your skin.
+Before you queue, one practical tip: the tax refund saves you a few percent, but buying the wrong product costs you 100%. If a product is all Hangul, [Kotiful](https://kotiful.app/?utm_source=blog&utm_medium=organic&utm_campaign=olive-young-tax-refund) scans the product with your iPhone camera and tells you in English what's inside and how it fits your skin.
 
 ## FAQ
 
@@ -151,6 +151,6 @@ Rules change. VisitKorea itself suggests checking details with store staff or th
 
 ## Scan before you pay
 
-Before you queue at the till, scan the boxes. [Kotiful](https://kotiful.app/?utm_source=blog&utm_medium=organic&utm_campaign=olive-young-tax-refund) shows English ingredients, a score for your skin and the Olive Young price in USD and KRW for about 11,000 Olive Young skincare products. Your first 5 scans are free with no account; the Trip Pass ($19.99) covers 50 scans over 7 days. iPhone only, and not affiliated with Olive Young. [Get it on the App Store](https://apps.apple.com/app/id6840226253).
+Before you queue at the till, scan the products. [Kotiful](https://kotiful.app/?utm_source=blog&utm_medium=organic&utm_campaign=olive-young-tax-refund) shows English ingredients, a score for your skin and the Olive Young price in USD and KRW for about 11,000 Olive Young skincare products. Your first 5 scans are free with no account; the Trip Pass ($19.99) covers 50 scans over 7 days. iPhone only, and not affiliated with Olive Young. [Get it on the App Store](https://apps.apple.com/app/id6840226253).
 
 *Rules checked December 2026 on VisitKorea (updated October 19, 2026) and Toss Payments (information as of October 25, 2026).*

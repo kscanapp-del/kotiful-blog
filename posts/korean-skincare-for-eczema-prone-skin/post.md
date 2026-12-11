@@ -108,7 +108,7 @@ Korean cosmetics use standardized ingredient names, maintained in the Korea Cosm
 
 **8. Anything you already know you react to.** Snail mucin, for instance, is 달팽이점액여과물 on a Korean label, which is worth knowing if you react to snails or shellfish. If a doctor's patch test has given you a list, that list beats any general guide.
 
-If you shop in Korea, this is where Kotiful fits in: save your trigger list once, and when you point your iPhone at a Korean skincare label it shows the ingredients in English and flags anything on your list, so you aren't hunting for 메칠이소치아졸리논 by eye.
+If you shop in Korea, this is where Kotiful fits in: save your trigger list once, and when you point your iPhone at a Korean skincare product it shows the ingredients in English and flags anything on your list, so you aren't hunting for 메칠이소치아졸리논 by eye.
 
 ## The swap table: instead of this, look for that
 
@@ -160,6 +160,6 @@ This is general information, not medical advice. A dermatologist can diagnose ec
 
 ## Scan once, skip the guesswork
 
-You now know the eight checks. Kotiful does the reading part: add 향료, lanolin, MIT or anything from your patch test to your avoid list, then scan a Korean skincare label with your iPhone to see the ingredients in English with your matches flagged. It covers about 11,000 Olive Young skincare products (skincare only, not makeup or perfume), and your first 5 scans are free with no account.
+You now know the eight checks. Kotiful does the reading part: add 향료, lanolin, MIT or anything from your patch test to your avoid list, then scan a Korean skincare product with your iPhone to see the ingredients in English with your matches flagged. It covers about 11,000 Olive Young skincare products (skincare only, not makeup or perfume), and your first 5 scans are free with no account.
 
 [Save your triggers in Kotiful](https://kotiful.app/skin-compatibility?utm_source=blog&utm_medium=organic&utm_campaign=korean-skincare-for-eczema-prone-skin)
