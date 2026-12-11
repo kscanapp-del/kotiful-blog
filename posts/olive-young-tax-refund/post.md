@@ -43,6 +43,7 @@ internal_links:
 - /guides/olive-young-sale-guide
 - /guides/myeongdong-olive-young
 - /guides/seoul-beauty-shopping
+- /blog/incheon-airport-duty-free-vs-olive-young
 status: published
 ---
 
@@ -129,7 +130,7 @@ The fix for Day 1 is easy: add one more item to reach 15,000 won, or wait and bu
 
 ## Pair it with the sale calendar
 
-Tax refund stacks with whatever price you actually pay, so timing your trip around a sale helps twice. Our [Olive Young sale guide](/guides/olive-young-sale-guide) covers when the big sales run. If it's your first visit, [first time at Olive Young](/guides/olive-young-first-time) walks you through the store itself, and our [Myeongdong Olive Young guide](/guides/myeongdong-olive-young) helps you pick a branch. Planning more than one stop? See [Seoul beauty shopping](/guides/seoul-beauty-shopping).
+Tax refund stacks with whatever price you actually pay, so timing your trip around a sale helps twice. Our [Olive Young sale guide](/guides/olive-young-sale-guide) covers when the big sales run. If it's your first visit, [first time at Olive Young](/guides/olive-young-first-time) walks you through the store itself, and our [Myeongdong Olive Young guide](/guides/myeongdong-olive-young) helps you pick a branch. Planning more than one stop? See [Seoul beauty shopping](/guides/seoul-beauty-shopping). Flying out of Incheon? [Incheon Airport duty free vs Olive Young](/blog/incheon-airport-duty-free-vs-olive-young) covers the last places to shop before your flight.
 
 Before you queue, one practical tip: the tax refund saves you a few percent, but buying the wrong product costs you 100%. If a product is all Hangul, [Kotiful](https://kotiful.app/?utm_source=blog&utm_medium=organic&utm_campaign=olive-young-tax-refund) scans the product with your iPhone camera and tells you in English what's inside and how it fits your skin.
 

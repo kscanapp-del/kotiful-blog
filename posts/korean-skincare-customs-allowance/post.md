@@ -64,6 +64,8 @@ internal_links:
 - /guides/olive-young-shopping-list
 - /blog/olive-young-tax-refund
 - /blog/korean-vs-us-sunscreen-versions
+- /blog/korean-skincare-souvenirs
+- /blog/what-skincare-to-pack-for-korea
 status: published
 ---
 
@@ -137,7 +139,7 @@ Customs allowances are about value. Your flight's liquid rules are about volume 
 
 Your receipts do two jobs. In Korea, they're how you claim the VAT refund (see our [Olive Young tax refund guide](/blog/olive-young-tax-refund)). At home, they show customs what you paid. Keep them together in your hand luggage.
 
-Two more pages to plan the haul itself: the [Olive Young shopping list](/guides/olive-young-shopping-list) and our guide to [Seoul beauty shopping](/guides/seoul-beauty-shopping).
+Two more pages to plan the haul itself: the [Olive Young shopping list](/guides/olive-young-shopping-list) and our guide to [Seoul beauty shopping](/guides/seoul-beauty-shopping). Buying for friends? See [Korean skincare souvenirs](/blog/korean-skincare-souvenirs), and if you're still packing, [what skincare to bring to Korea](/blog/what-skincare-to-pack-for-korea).
 
 Your allowance is finite, so spend it on things that suit your skin. In the store, [Kotiful](https://kotiful.app/?utm_source=blog&utm_medium=organic&utm_campaign=korean-skincare-customs-allowance) scans Korean skincare products with your iPhone camera and shows the ingredients in English, scored for your skin, with the Olive Young price.
 
