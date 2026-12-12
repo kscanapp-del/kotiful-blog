@@ -10,7 +10,7 @@ secondary_keywords:
 - korea tax refund minimum purchase cosmetics
 - tax free shopping korea passport olive young
 date_published: '2026-12-11'
-date_modified: '2026-12-11'
+date_modified: '2026-12-12'
 author: Kotiful Editorial
 hero_image: hero.webp
 hero_alt: Checklist of passport, receipt, counter and airport for an Olive Young tax refund in Korea
@@ -18,8 +18,8 @@ key_takeaways:
 - Visitors who are not Korean citizens and stay in Korea under six months can claim back VAT on purchases of 15,000 won or more per receipt.
 - Instant refund at the till works when a single payment is 15,000 won or more but under 1,000,000 won, as long as your instant-refund purchases total no more than 5,000,000 won per trip.
 - Bigger single receipts go through a downtown refund booth (up to 6,000,000 won per receipt) or the airport, which has no purchase cap.
-- Bring your passport, keep products unopened if you'll claim later, and leave Korea within three months of buying.
-- The refund is VAT minus a service fee; one Korean payments company estimates you get back roughly 6-8%.
+- Bring your physical passport, keep products unopened if you'll claim later, and leave Korea within three months of buying.
+- The refund is VAT minus a service fee; Olive Young says it works out to 5-8% of the purchase amount, counted in 1,000-won steps.
 faqs:
 - q: What is the minimum purchase for a tax refund at Olive Young?
   a: 15,000 won on a single receipt. Two small receipts can't be added together to reach it.
@@ -30,9 +30,15 @@ faqs:
 - q: How long does an airport tax refund take?
   a: VisitKorea says airport refunds paid to an international credit card, Alipay or WeChat Pay arrive within one to two months.
 sources:
-- name: VisitKorea (Korea Tourism Organization), Duty-free shopping and tax refund (updated 2026-10-19)
+- name: VisitKorea (Korea Tourism Organization), Duty-free shopping and tax refund (updated 2026-10-19; re-fetched 2026-12-12)
   url: https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=140736
-- name: Toss Payments, Tax refund guide (2026-11-02, info as of 2026-10-25)
+- name: VisitKorea, Comprehensive Tax Refund Guide (dated 2025-10-20; fetched 2026-12-12)
+  url: https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?vcontsId=248765
+- name: Olive Young, Myeongdong Global store page, tax refund FAQ (fetched 2026-12-12)
+  url: https://myeongdongtown.oliveyoung.com/en
+- name: 'Korean law: Special rules on VAT for foreign tourists, Art. 6 (in force 2026-01-02; fetched 2026-12-12)'
+  url: https://law.go.kr/lsLinkCommonInfo.do?lspttninfSeq=129167
+- name: Toss Payments, Tax refund guide (2026-11-02, info as of 2026-10-25, page modified 2026-12-12)
   url: https://www.tosspayments.com/blog/articles/54267
 - name: CJ Newsroom, Olive Young global tourism district strategy (2025-07-22)
   url: https://cjnews.cj.net/cj올리브영-글로벌관광상권-전략-성과오프라인/
@@ -47,17 +53,15 @@ internal_links:
 status: published
 ---
 
-You did the research, filled the basket, and the cashier asks one question you weren't ready for: "Tax refund?"
+**Yes, tourists get a tax refund at Olive Young: if you're not a Korean citizen and you're staying in Korea for under six months, show your physical passport before you pay and you can get the VAT back on any receipt of 15,000 won or more.** Receipts under 1,000,000 won can be refunded instantly at the till (up to 5,000,000 won of instant-refund shopping per trip), and bigger ones are claimed at a downtown refund booth or the airport.
 
-**Short answer:** If you're not a Korean citizen and you're in Korea for under six months, you can get the VAT back on any Olive Young receipt of 15,000 won or more. Show your passport before you pay. Receipts under 1,000,000 won can usually be refunded instantly at the till; bigger ones are claimed at a downtown booth or the airport.
-
-That's the whole system in two sentences. The rest of this page is the decision flow, a worked example, and the small mistakes that quietly cost tourists their refund. Rules checked December 2026 against [VisitKorea](https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=140736), the Korea Tourism Organization's official site.
+That's the whole system in two sentences, and it's worth knowing before the cashier asks the one question you weren't ready for: "Tax refund?" The rest of this page is the decision flow, a worked example, and the small mistakes that quietly cost tourists their refund. Rules re-checked on December 12, 2026 against [VisitKorea](https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=140736), the Korea Tourism Organization's official site, and Olive Young's own [Myeongdong Global store page](https://myeongdongtown.oliveyoung.com/en).
 
 ## The 30-second answer
 
 ![Checklist card: Olive Young tax refund in 5 steps](card-1.png)
 
-1. **Bring your passport.** VisitKorea's instruction is simple: "Present your passport to the cashier and mention you would like to get a tax refund."
+1. **Bring your physical passport.** VisitKorea's instruction is simple: "Present your passport to the cashier and mention you would like to get a tax refund." Olive Young's store page asks for your "physical passport" for the instant refund.
 2. **Make each receipt 15,000 won or more.** That's per receipt. A Korean payments company, [Toss Payments](https://www.tosspayments.com/blog/articles/54267), points out that several small receipts can't be combined.
 3. **Under 1,000,000 won?** Ask for the instant refund. The tax comes off at the till.
 4. **1,000,000 won or more on one receipt?** Claim it later, at a downtown refund booth or at the airport.
@@ -69,15 +73,16 @@ VisitKorea lists the core condition as "Non-Korean citizens staying in Korea for
 
 You also need:
 
-- **Your passport**, shown at the till.
+- **Your physical passport**, shown at the till. Olive Young's store page sends shoppers without it to the airport refund counter instead, with a refund voucher.
 - **A store that offers tax refund.** VisitKorea says to look for a logo with "Tax free" or "Tax refund" on the store sign or the receipt.
 - **New goods.** VisitKorea says products must be new (unopened and unused). Toss Payments adds that items opened or used before they leave Korea are excluded from the refund.
+- **Eligible items.** Skincare is fine, but Olive Young lists "sanitary goods, shopping bags, and dried fruit products" as not eligible for the tax exemption.
 
 ## Instant refund at the Olive Young till: when it applies
 
 Olive Young's own newsroom says foreign shoppers who bring a passport and spend 15,000 won or more can pay the price without the tax, the instant VAT refund (부가세 즉시환급, bugase jeuksi hwangeup), at its major stores ([CJ Newsroom, July 2025](https://cjnews.cj.net/cj올리브영-글로벌관광상권-전략-성과오프라인/)).
 
-Three limits apply, per VisitKorea:
+Three limits apply, per VisitKorea and Korea's tax refund decree ([the version in force since January 2, 2026](https://law.go.kr/lsLinkCommonInfo.do?lspttninfSeq=129167)):
 
 | Rule | Limit |
 |---|---|
@@ -97,7 +102,7 @@ Instant refund stops at 1,000,000 won per payment. Above that, VisitKorea descri
 
 **Downtown refund booths.** Purchases must not exceed 6,000,000 won per receipt, and each booth only refunds receipts from its own refund company. You still report the refund at customs when you leave.
 
-**Airport or port terminal.** "There is no purchase amount limit during the stay," VisitKorea says. You use a counter or kiosk, and you may need to "Show the purchased goods and VAT refund receipts to the customs officer" to get the export approval stamp. Refunds go "automatically to your international credit card, Alipay, or WeChat Pay within one to two months."
+**Airport or port terminal.** "There is no purchase amount limit during the stay," VisitKorea says. You use a counter or kiosk, and you may need to "Show the purchased goods and VAT refund receipts to the customs officer" to get the export approval stamp. Refunds go "automatically to your international credit card, Alipay, or WeChat Pay within one to two months." At Incheon, VisitKorea's [tax refund guide](https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?vcontsId=248765) (dated October 2025) puts the refund counter near Gate 28 (3F) in Terminal 1 and near Gates 225, 249 and 274 (3F) in Terminal 2, with unstaffed kiosks open 24 hours.
 
 That airport step is why the unopened rule matters. If you claim later, keep those products sealed and reachable, not buried in checked luggage, until you're done at the refund counter.
 
@@ -105,11 +110,11 @@ That airport step is why the unopened rule matters. If you claim later, keep tho
 
 ## How much do you actually get back?
 
-Less than the full tax. Toss Payments explains the refund is the VAT minus a refund service fee, and estimates the effective rate at roughly 6-8% of what you spend, depending on the purchase band. Small purchases get less: its own example gives back about 1,000 won on a purchase of around 20,000 won. Your receipt or the refund screen shows the exact amount.
+Less than the full tax. Olive Young's own store page puts the refund at "5-8% of the purchase amount", the same for an instant or a later refund, and says amounts are "calculated in increments of 1,000 won." [Toss Payments](https://www.tosspayments.com/blog/articles/54267), a Korean payments company, explains the gap: you get the VAT minus a refund service fee. Small purchases sit at the bottom of the range. Toss's own examples give back about 1,000 won on a purchase of around 20,000 won and about 74,000 won on 1,000,000 won. Your receipt or the refund screen shows the exact amount.
 
 ### Worked example (illustration only)
 
-Say you shop three times on a one-week trip. Amounts are made up to show the rules; refunds are rough, based on Toss Payments' estimates.
+Say you shop three times on a one-week trip. Amounts are made up to show the rules; refunds are rough, based on Olive Young's 5-8% range.
 
 | Receipt | Amount | What happens |
 |---|---|---|
@@ -121,7 +126,7 @@ The fix for Day 1 is easy: add one more item to reach 15,000 won, or wait and bu
 
 ## Mistakes that cost tourists the refund
 
-1. **No passport on you.** The refund runs on your passport, and the cashier asks for it.
+1. **No physical passport on you.** Olive Young's instant refund asks for the physical passport; without it, you're sent to the airport counter with a voucher.
 2. **Splitting into tiny receipts.** Each receipt needs 15,000 won on its own.
 3. **Opening "airport claim" products early.** Opened or used items are excluded.
 4. **Packing them in checked luggage.** If customs asks to see the goods, they need to be with you at the refund step.
@@ -132,7 +137,7 @@ The fix for Day 1 is easy: add one more item to reach 15,000 won, or wait and bu
 
 Tax refund stacks with whatever price you actually pay, so timing your trip around a sale helps twice. Our [Olive Young sale guide](/guides/olive-young-sale-guide) covers when the big sales run. If it's your first visit, [first time at Olive Young](/guides/olive-young-first-time) walks you through the store itself, and our [Myeongdong Olive Young guide](/guides/myeongdong-olive-young) helps you pick a branch. Planning more than one stop? See [Seoul beauty shopping](/guides/seoul-beauty-shopping). Flying out of Incheon? [Incheon Airport duty free vs Olive Young](/blog/incheon-airport-duty-free-vs-olive-young) covers the last places to shop before your flight.
 
-Before you queue, one practical tip: the tax refund saves you a few percent, but buying the wrong product costs you 100%. If a product is all Hangul, [Kotiful](https://kotiful.app/?utm_source=blog&utm_medium=organic&utm_campaign=olive-young-tax-refund) scans the product with your iPhone camera and tells you in English what's inside and how it fits your skin.
+Before you queue, one practical tip: the tax refund saves you a few percent, but buying the wrong product costs you 100%. If a product is all Hangul, point your iPhone at the product and [Kotiful](https://kotiful.app/?utm_source=blog&utm_medium=organic&utm_campaign=olive-young-tax-refund) tells you in English what's inside and how it fits your skin.
 
 ## FAQ
 
@@ -154,4 +159,4 @@ Rules change. VisitKorea itself suggests checking details with store staff or th
 
 Before you queue at the till, scan the products. [Kotiful](https://kotiful.app/?utm_source=blog&utm_medium=organic&utm_campaign=olive-young-tax-refund) shows English ingredients, a score for your skin and the Olive Young price in USD and KRW for about 11,000 Olive Young skincare products. Your first 5 scans are free with no account; the Trip Pass ($19.99) covers 50 scans over 7 days. iPhone only, and not affiliated with Olive Young. [Get it on the App Store](https://apps.apple.com/app/id6840226253).
 
-*Rules checked December 2026 on VisitKorea (updated October 19, 2026) and Toss Payments (information as of October 25, 2026).*
+*Rules re-checked December 12, 2026 on VisitKorea (updated October 19, 2026), Korea's tax refund decree (in force since January 2, 2026), Olive Young's Myeongdong Global store page and Toss Payments (information as of October 25, 2026).*
