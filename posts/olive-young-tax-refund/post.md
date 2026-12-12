@@ -160,6 +160,6 @@ Rules change. VisitKorea itself suggests checking details with store staff or th
 
 ## Scan before you pay
 
-Before you queue at the till, scan the products. [Kotiful](https://kotiful.app/?utm_source=blog&utm_medium=organic&utm_campaign=olive-young-tax-refund) shows English ingredients, a score for your skin and the Olive Young price in USD and KRW for about 11,000 Olive Young skincare products. Your first 5 scans are free with no account; the Trip Pass ($19.99) covers 50 scans over 7 days. iPhone only, and not affiliated with Olive Young. [Get it on the App Store](https://apps.apple.com/app/id6840226253).
+Before you queue at the till, scan the products. [Kotiful](https://kotiful.app/?utm_source=blog&utm_medium=organic&utm_campaign=olive-young-tax-refund) shows English ingredients, a score for your skin and the Olive Young price in USD and KRW for about 11,000 Olive Young skincare products. Your first 5 scans are free with no account; the Trip Pass ($9.99) covers 50 scans over 7 days. iPhone only, and not affiliated with Olive Young. [Get it on the App Store](https://apps.apple.com/app/id6840226253).
 
 *Rules re-checked December 12, 2026 on VisitKorea (updated October 19, 2026), Korea's tax refund decree (in force since January 2, 2026), Olive Young's Myeongdong Global store page and Toss Payments (information as of October 25, 2026).*

@@ -157,7 +157,7 @@ This is general information, not medical advice. If you use prescribed skincare 
 
 ## Know what you're buying before it replaces anything
 
-When a Korean product is about to join your routine, point your iPhone at the product. Kotiful shows the ingredients in English, scores them for your skin and flags anything on your avoid list, for about 11,000 Olive Young skincare products (skincare only, not makeup or perfume). Your first 5 scans are free with no account, and the Trip Pass covers 50 scans over 7 days for $19.99. iPhone only, and not affiliated with Olive Young.
+When a Korean product is about to join your routine, point your iPhone at the product. Kotiful shows the ingredients in English, scores them for your skin and flags anything on your avoid list, for about 11,000 Olive Young skincare products (skincare only, not makeup or perfume). Your first 5 scans are free with no account, and the Trip Pass covers 50 scans over 7 days for $9.99. iPhone only, and not affiliated with Olive Young.
 
 [See how Kotiful reads Korean skincare](https://kotiful.app/korean-skincare-translation?utm_source=blog&utm_medium=organic&utm_campaign=what-skincare-to-pack-for-korea)
 

@@ -162,6 +162,6 @@ No. The refund is Korea's VAT coming back to you. Your home allowance is a separ
 
 ## Spend your allowance on the right products
 
-Scan Korean products in store before they go in the basket. [Kotiful](https://kotiful.app/?utm_source=blog&utm_medium=organic&utm_campaign=korean-skincare-customs-allowance) covers about 11,000 Olive Young skincare products: English ingredients, a skin-fit score and the price in USD and KRW. First 5 scans free, no account; the Trip Pass ($19.99) gives 50 scans over 7 days. iPhone only, not affiliated with Olive Young. [Get it on the App Store](https://apps.apple.com/app/id6840226253).
+Scan Korean products in store before they go in the basket. [Kotiful](https://kotiful.app/?utm_source=blog&utm_medium=organic&utm_campaign=korean-skincare-customs-allowance) covers about 11,000 Olive Young skincare products: English ingredients, a skin-fit score and the price in USD and KRW. First 5 scans free, no account; the Trip Pass ($9.99) gives 50 scans over 7 days. iPhone only, not affiliated with Olive Young. [Get it on the App Store](https://apps.apple.com/app/id6840226253).
 
 *Allowances checked December 2026 on the official pages linked above. Re-check before you travel: rules and amounts change.*
