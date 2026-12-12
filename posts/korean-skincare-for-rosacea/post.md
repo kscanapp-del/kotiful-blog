@@ -18,7 +18,7 @@ key_takeaways:
 - 'The American Academy of Dermatology (AAD) lists eight ingredients rosacea-prone skin should avoid: alcohol, camphor, fragrance, glycolic acid, lactic acid, menthol, sodium lauryl sulfate and urea.'
 - Every one of them has a fixed Korean name on the 전성분 (full ingredient) list, so you can spot them without reading Korean.
 - 'Witch hazel hides well: on a Korean label it''s 버지니아풍년화, not anything that looks like ''witch hazel''.'
-- Centella (병풀) has one small rosacea trial behind it, testing one brand's mask alongside prescription treatment. That's not proof, so treat 'calming' on the box as marketing.
+- Centella (병풀) has one small rosacea trial behind it, testing one brand's mask alongside prescription treatment. That's not proof, so treat 'calming' on the pack as marketing.
 - 'Rosacea itself is a medical condition: a dermatologist diagnoses it and decides treatment.'
 faqs:
 - q: Is centella good for rosacea?
@@ -58,9 +58,9 @@ internal_links:
 status: published
 ---
 
-You can read every word of an Olive Young price tag and still have no idea whether the cream in your hand is about to turn your cheeks the color of the shopping bag. If your skin is rosacea-prone, the box's "calming" sticker isn't the answer. The ingredient list on the back is.
+You can read every word of an Olive Young price tag and still have no idea whether the cream in your hand is about to turn your cheeks the color of the shopping bag. If your skin is rosacea-prone, the product's "calming" sticker isn't the answer. The ingredient list on the back is.
 
-**Short answer:** dermatologists don't have a list of "good Korean products for rosacea", but they do have a list of ingredients to avoid. The American Academy of Dermatology (AAD) names eight: alcohol, camphor, fragrance, glycolic acid, lactic acid, menthol, sodium lauryl sulfate and urea. Each has a fixed Korean name on the 전성분 (jeonseongbun, "full ingredient list"), so you can find them on a Korean box in seconds once you know the shapes.
+**Short answer:** dermatologists don't have a list of "good Korean products for rosacea", but they do have a list of ingredients to avoid. The American Academy of Dermatology (AAD) names eight: alcohol, camphor, fragrance, glycolic acid, lactic acid, menthol, sodium lauryl sulfate and urea. Each has a fixed Korean name on the 전성분 (jeonseongbun, "full ingredient list"), so you can find them on a Korean label in seconds once you know the shapes.
 
 This guide gives you those shapes, one surprising name that hides witch hazel, and an honest look at what centella and friends can and can't promise.
 

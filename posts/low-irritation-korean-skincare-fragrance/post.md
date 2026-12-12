@@ -71,7 +71,7 @@ internal_links:
 status: published
 ---
 
-Seventeen of twenty. That's how many Olive Young Korea skincare products with 저자극 ("low irritation") in their name still list fragrance on the back of the box.
+Seventeen of twenty. That's how many Olive Young Korea skincare products with 저자극 ("low irritation") in their name still list fragrance on the back of the product.
 
 **Short answer:** "Low irritation" on a Korean product is a claim, not a certification, and it doesn't mean fragrance-free. In Kotiful's catalog of Olive Young Korea skincare, 131 products have a name that makes a gentle claim (*sensitive*, 저자극, 무향, 순한 "mild" and the like), and 60 of them (46%) list fragrance. The only way to know is the ingredient list, and you can read it in about ten seconds once you know four Korean words.
 
@@ -112,17 +112,17 @@ Kotiful covers about 11,000 Olive Young skincare products overall; this check us
 
 We read Korea's Cosmetics Act (the official English translation) looking for a definition of 저자극 and didn't find one. What the Act does say matters, though:
 
-- **Every ingredient goes on the box.** Article 10 requires the outer package to list all ingredients used to make the cosmetic, with narrow exceptions set by decree. That's the list you'll read below.
+- **Every ingredient goes on the packaging.** Article 10 requires the outer package to list all ingredients used to make the cosmetic, with narrow exceptions set by decree. That's the list you'll read below.
 - **Claims can't mislead.** Article 13 bans labeling and advertising that deceives or misleads consumers.
 - **Brands must be able to back claims up.** Under Article 14, a business must be able to substantiate its labeling and advertising, and the Ministry can ask for the data and order the ad stopped if it isn't provided.
 
-So a brand putting 저자극 on a box is expected to have a reason for it. But "low irritation" has no fixed recipe, and nothing in what we read says it must exclude fragrance. The US has the same gap with its own version of the word. The [FDA says](https://www.fda.gov/cosmetics/cosmetics-labeling-claims/hypoallergenic-cosmetics) "there are no Federal standards or definitions that govern the use of the term 'hypoallergenic,'" and that "the term means whatever a particular company wants it to mean."
+So a brand putting 저자극 on a pack is expected to have a reason for it. But "low irritation" has no fixed recipe, and nothing in what we read says it must exclude fragrance. The US has the same gap with its own version of the word. The [FDA says](https://www.fda.gov/cosmetics/cosmetics-labeling-claims/hypoallergenic-cosmetics) "there are no Federal standards or definitions that govern the use of the term 'hypoallergenic,'" and that "the term means whatever a particular company wants it to mean."
 
 If you want the full set of Korean claim words (vegan, clean, dermatologist-tested and friends), our [guide to Korean skincare label claims](/for/korean-skincare-label-claims) covers them. This post sticks to one question: does "gentle" on the front mean no fragrance on the back?
 
 ## 무향 vs 무향료 vs 향료: three words, three meanings
 
-These three look almost identical, and they're easy to mix up when you're squinting at a tiny box in a busy store.
+These three look almost identical, and they're easy to mix up when you're squinting at a tiny label in a busy store.
 
 - **향료 (hyangnyo): fragrance.** This is the one on the ingredient list. Korea's cosmetic ingredient dictionary, run by the Korea Cosmetic Association (KCIA), lists [향료 as the Korean name for Fragrance, Perfume, Parfum and Flavor](http://kcia.or.kr/cid/search/ingd_view.php?no=4852), used to create or mask a scent.
 - **무향 (muhyang): no scent.** 무 means "none." Literally, it says the product doesn't smell of anything. It doesn't promise that no fragrance ingredient was used.
@@ -153,21 +153,21 @@ Korean names are from the [KCIA ingredient dictionary](https://kcia.or.kr/cid/se
 
 **3. Essential oils and plant extracts.** This is the part "natural" marketing glosses over. The [FDA notes](https://www.fda.gov/cosmetics/cosmetic-ingredients/fragrances-cosmetics) that "there is no regulatory definition for 'essential oils'" and that "the law treats ingredients from plants the same as those from any other source." Among our 131 gentle-name products, 28 list an essential oil.
 
-This is where a scanner earns its place. If fragrance is something you avoid, add it to your avoid list in [Kotiful](https://kotiful.app/korean-skincare-translation?utm_source=blog&utm_medium=organic&utm_campaign=low-irritation-korean-skincare-fragrance), point your iPhone at the product, and it flags the match even when the front of the box says 저자극.
+This is where a scanner earns its place. If fragrance is something you avoid, add it to your avoid list in [Kotiful](https://kotiful.app/korean-skincare-translation?utm_source=blog&utm_medium=organic&utm_campaign=low-irritation-korean-skincare-fragrance), point your iPhone at the product, and it flags the match even when the front of the pack says 저자극.
 
 ## How to check a Korean label for fragrance in 10 seconds
 
-![Checklist card: check a Korean box for fragrance in 10 seconds](card-2.png)
+![Checklist card: check a Korean product for fragrance in 10 seconds](card-2.png)
 
-Screenshot this. It works on any Korean skincare box, scanner or not:
+Screenshot this. It works on any Korean skincare product, scanner or not:
 
-1. **Flip the box.** Find 전성분 (jeonseongbun), the full ingredient list. The front is marketing; the back is the answer.
+1. **Flip the pack.** Find 전성분 (jeonseongbun), the full ingredient list. The front is marketing; the back is the answer.
 2. **Find 향료 (hyangnyo).** Ingredient lists generally run from most to least (that's the US rule per the FDA, where anything at 1% or less can go in any order), so fragrance often sits near the end. Position is a rough hint, not a measurement.
 3. **Scan for the allergen names:** 리모넨, 리날룰, 시트로넬올, 제라니올. If you see them, the product contains fragrance components even if 향료 isn't there.
 4. **Look up plant oils you don't recognize.** Some are essential oils, many aren't. Don't assume either way.
 5. **Treat 무향 as "check anyway."** It means no scent, not no fragrance.
 
-A tiny bonus word: the first ingredient on a lot of Korean boxes is **정제수 (jeongjesu)**, which the KCIA dictionary lists as [water](https://kcia.or.kr/cid/search/ingd_list.php?skind=ALL&sword=%22Water%22). Seeing it first is normal and tells you you're in the right place.
+A tiny bonus word: the first ingredient on a lot of Korean products is **정제수 (jeongjesu)**, which the KCIA dictionary lists as [water](https://kcia.or.kr/cid/search/ingd_list.php?skind=ALL&sword=%22Water%22). Seeing it first is normal and tells you you're in the right place.
 
 ![Decoder card: 8 Korean label words for gentle and fragrance claims](card-1.png)
 
@@ -178,7 +178,7 @@ Fragrance isn't a problem for everyone. The [FDA](https://www.fda.gov/cosmetics/
 - **If you react to products easily.** The [AAD notes](https://www.aad.org/public/diseases/eczema/types/contact-dermatitis) that some of the more common allergic triggers "are fragrance and nickel, which are found in hundreds of products and everyday items."
 - **If you have rosacea-prone skin.** The [AAD's rosacea tips](https://www.aad.org/public/diseases/rosacea/insider/tips) list fragrance among ingredients dermatologists suggest avoiding and say to "choose fragrance-free (rather than unscented) products." Our [rosacea guide](/blog/korean-skincare-for-rosacea) maps that advice to Korean labels.
 - **If you have eczema-prone skin.** See our [guide to Korean skincare for eczema-prone skin](/blog/korean-skincare-for-eczema-prone-skin).
-- **If you're shopping for "sensitive" picks in Seoul.** Our [Olive Young sensitive-skin guide](/for/olive-young-sensitive-skin) is a faster start than reading every box. For how 향료 behaves as an ingredient (and why a 무향 product can still carry a masking fragrance), see our [fragrance ingredient page](/ingredients/fragrance).
+- **If you're shopping for "sensitive" picks in Seoul.** Our [Olive Young sensitive-skin guide](/for/olive-young-sensitive-skin) is a faster start than reading every label. For how 향료 behaves as an ingredient (and why a 무향 product can still carry a masking fragrance), see our [fragrance ingredient page](/ingredients/fragrance).
 
 And if a new product stings, the advice from Korea's MFDS is simple: if an allergic reaction or skin irritation shows up, [stop using it right away and see a specialist](https://www.korea.kr/news/healthView.do?newsId=148965990).
 
@@ -186,7 +186,7 @@ This is general information, not medical advice. A dermatologist can help you wo
 
 ## Is "low irritation" pointless, then?
 
-No. A brand that puts 저자극 on the box may have tested the product or kept known troublemakers out, and Korean law expects it to be able to back up the claim. Plenty of products in our data have a gentle name and no fragrance on the list; most of the 131 didn't list fragrance at all.
+No. A brand that puts 저자극 on the pack may have tested the product or kept known troublemakers out, and Korean law expects it to be able to back up the claim. Plenty of products in our data have a gentle name and no fragrance on the list; most of the 131 didn't list fragrance at all.
 
 What our numbers show is narrower and more useful: the gentle word on the front and the fragrance question on the back are separate. If fragrance is the thing you're avoiding, the word 저자극 alone won't settle it. The ingredient list will.
 
@@ -206,6 +206,6 @@ Fewer fragrance ingredients means fewer chances to react to fragrance, which is 
 
 ## Read the back, in English
 
-Standing in Olive Young with a 저자극 box and no idea what's on the back? Point your iPhone at the product and [Kotiful](https://kotiful.app/korean-skincare-translation?utm_source=blog&utm_medium=organic&utm_campaign=low-irritation-korean-skincare-fragrance) shows every ingredient in English, scored for your skin, and flags anything on your avoid list, fragrance included. No barcode needed, and your first 5 scans are free with no account. Kotiful covers about 11,000 Olive Young skincare products (skincare only, not makeup or perfume), runs on iPhone, and isn't affiliated with Olive Young.
+Standing in Olive Young with a 저자극 product and no idea what's on the back? Point your iPhone at the product and [Kotiful](https://kotiful.app/korean-skincare-translation?utm_source=blog&utm_medium=organic&utm_campaign=low-irritation-korean-skincare-fragrance) shows every ingredient in English, scored for your skin, and flags anything on your avoid list, fragrance included. No barcode needed, and your first 5 scans are free with no account. Kotiful covers about 11,000 Olive Young skincare products (skincare only, not makeup or perfume), runs on iPhone, and isn't affiliated with Olive Young.
 
 *Data as of Dec 11, 2026. Formulas change; the label in your hand is the one that counts.*

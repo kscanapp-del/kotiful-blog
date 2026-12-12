@@ -23,7 +23,7 @@ faqs:
 - q: Is snail mucin OK for eczema?
   a: We found no eczema-specific guidance on snail mucin in the AAD, NHS or NEA pages we read. It's 달팽이점액여과물 on a Korean label. If you know you react to snails or shellfish, ask your doctor first, and patch-test anything new.
 - q: Is centella good for eczema?
-  a: We didn't find eczema-specific trials of centella (병풀추출물) in the sources we checked. The best-known centella trial is in rosacea and is small. Treat 'cica' on the box as a description, not a promise.
+  a: We didn't find eczema-specific trials of centella (병풀추출물) in the sources we checked. The best-known centella trial is in rosacea and is small. Treat 'cica' on the pack as a description, not a promise.
 - q: Are Korean sunscreens OK on eczema-prone skin?
   a: Read the list like any other product. The AAD's eczema product tips suggest sunscreens with titanium dioxide (티타늄디옥사이드) and/or zinc oxide (징크옥사이드), and Allergy UK notes sunscreens can contain preservatives and perfumes that irritate. Check for 향료 and the preservatives in this guide.
 sources:
@@ -63,9 +63,9 @@ internal_links:
 status: published
 ---
 
-Somewhere in Seoul right now, someone with eczema-prone skin is holding a beautiful jar of cream, reading the word "soothing" in English on the front and 70 words of Hangul on the back. Only one side of that box is useful.
+Somewhere in Seoul right now, someone with eczema-prone skin is holding a beautiful jar of cream, reading the word "soothing" in English on the front and 70 words of Hangul on the back. Only one side of that product is useful.
 
-**Short answer:** there's no official list of "Korean products for eczema", but eczema organizations agree on what to watch for. Fragrance tops the list, followed by certain preservatives (formaldehyde types, methylisothiazolinone, parabens) and lanolin, according to the [National Eczema Association](https://nationaleczema.org/types-of-eczema/contact-dermatitis/) (NEA). Every one of these has a fixed Korean name on the 전성분 (jeonseongbun, "full ingredient list"), so you can check a Korean box without reading Korean.
+**Short answer:** there's no official list of "Korean products for eczema", but eczema organizations agree on what to watch for. Fragrance tops the list, followed by certain preservatives (formaldehyde types, methylisothiazolinone, parabens) and lanolin, according to the [National Eczema Association](https://nationaleczema.org/types-of-eczema/contact-dermatitis/) (NEA). Every one of these has a fixed Korean name on the 전성분 (jeonseongbun, "full ingredient list"), so you can check a Korean product without reading Korean.
 
 Below: the eight checks, the Hangul for each, a swap table you can screenshot, and what the guidance says about routines.
 

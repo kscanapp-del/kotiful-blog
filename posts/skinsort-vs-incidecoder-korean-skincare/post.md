@@ -18,10 +18,10 @@ key_takeaways:
 - In our lookup of 10 Korean products, INCIDecoder found 9 and SkinSort found 7, with 2 we couldn't check on SkinSort. Neither found a Korea-first cream we searched for.
 - Where both sites had the same product, the first six ingredients matched in order on 4 of 6 products, but the total ingredient count matched on only 2.
 - Our fetch tool couldn't load CosDNA at all on the test day, so we have no CosDNA results; that's a limit of our method, not a verdict on CosDNA.
-- Use SkinSort for filters and comparisons, INCIDecoder for plain-English ingredient explanations, and always check the list on the box in your hand.
+- Use SkinSort for filters and comparisons, INCIDecoder for plain-English ingredient explanations, and always check the list on the product in your hand.
 faqs:
 - q: Is INCIDecoder accurate?
-  a: Its product pages are uploaded by users and checked by admins before they go public, and the site invites error reports. In our test, its first six ingredients matched SkinSort's on 4 of the 6 products both sites had. Lists still differ between versions of a product, so check the box you're holding.
+  a: Its product pages are uploaded by users and checked by admins before they go public, and the site invites error reports. In our test, its first six ingredients matched SkinSort's on 4 of the 6 products both sites had. Lists still differ between versions of a product, so check the product you're holding.
 - q: Is SkinSort free?
   a: SkinSort's about page invites you to create a free account and doesn't mention paid plans. It's on the web, iOS and Android.
 - q: What does CosDNA's safety number mean?
@@ -49,7 +49,7 @@ internal_links:
 status: published
 ---
 
-Type a Korean skincare product into an ingredient database and you'll usually get an answer. The real question is whether it's the answer for the bottle in your hand. Short version: for Korean products, **SkinSort** is best for filters and side-by-side comparisons, **INCIDecoder** is best for understanding what each ingredient does, and neither replaces reading the list on your actual box.
+Type a Korean skincare product into an ingredient database and you'll usually get an answer. The real question is whether it's the answer for the bottle in your hand. Short version: for Korean products, **SkinSort** is best for filters and side-by-side comparisons, **INCIDecoder** is best for understanding what each ingredient does, and neither replaces reading the list on your actual product.
 
 We looked up 10 Korean skincare products on all three databases, including CosDNA, and logged everything we saw. Here's what happened.
 
@@ -58,7 +58,7 @@ We looked up 10 Korean skincare products on all three databases, including CosDN
 - **Want to filter or compare?** SkinSort. Its product pages carry labels like fungal-acne-safe, fragrance-free and alcohol-free, plus Compare and Find dupes buttons.
 - **Want to understand an ingredient?** INCIDecoder. Its product pages explain ingredients in plain English and group them by what they do.
 - **Want per-ingredient acne and irritation numbers?** That's what CosDNA is known for. We couldn't load it in our test (more on that below), so we can't report how it handled these products.
-- **Holding a Korean box in a store?** None of them reads Hangul from the shelf. You'll need the English product name first.
+- **Holding a Korean product in a store?** None of them reads Hangul from the shelf. You'll need the English product name first.
 
 ## How we tested
 
@@ -111,7 +111,7 @@ Six products had a full page on both INCIDecoder and SkinSort. We compared them.
 
 The surprising one was Beauty of Joseon on SkinSort. At the address for Relief Sun: Rice + Probiotics, the page title read "Rice + Niacinamide," though the brand page still listed Rice + Probiotics. The first six ingredients matched INCIDecoder's Rice + Probiotics entry anyway. We're reporting it as we saw it.
 
-None of this means either site is careless. Korean brands sell different versions in different markets and update formulas, and SkinSort's own pages say "Brands reformulate often, so always check the packaging before use." The takeaway is simple: a database entry is a starting point, and the box is the final word.
+None of this means either site is careless. Korean brands sell different versions in different markets and update formulas, and SkinSort's own pages say "Brands reformulate often, so always check the packaging before use." The takeaway is simple: a database entry is a starting point, and the packaging is the final word.
 
 ## What each database does best
 
@@ -145,6 +145,6 @@ We make Kotiful, so take this section with that in mind. It's a different approa
 
 ## Which should you use?
 
-Use SkinSort to shortlist, INCIDecoder to understand, and the product in your hand to decide. If you're shopping in Korea, or the box only speaks Hangul, our [Korean skincare ingredient checker guide](/for/korean-skincare-ingredient-checker) shows how to read a list on the spot.
+Use SkinSort to shortlist, INCIDecoder to understand, and the product in your hand to decide. If you're shopping in Korea, or the product only speaks Hangul, our [Korean skincare ingredient checker guide](/for/korean-skincare-ingredient-checker) shows how to read a list on the spot.
 
 And when it's just you, a shelf and a Korean product, [try Kotiful's ingredient checker](https://kotiful.app/skincare-ingredient-checker?utm_source=blog&utm_medium=organic&utm_campaign=skinsort-vs-incidecoder-korean-skincare). Your first 5 scans are free.

@@ -1,7 +1,7 @@
 ---
 title: 'Olive Young for Men: What to Buy, Decoded by Skin Type'
 slug: olive-young-for-men
-description: 'Olive Young for men, decoded: the Korean words on men''s boxes, how to pick by oily, acne-prone or post-shave skin, sun sticks vs creams, and a 3-step routine.'
+description: 'Olive Young for men, decoded: the Korean words on men''s products, how to pick by oily, acne-prone or post-shave skin, sun sticks vs creams, and a 3-step routine.'
 h1: 'Olive Young for Men: The Men''s Aisle, Decoded'
 topic: olive-young
 primary_keyword: olive young for men
@@ -16,7 +16,7 @@ hero_image: hero.webp
 hero_alt: The Korean word 올인원 (olinwon), meaning all-in-one, next to the title Olive Young for Men
 key_takeaways:
 - 'Most Korean men''s skincare is built around one product: the 올인원 (olinwon), an all-in-one that replaces toner and lotion.'
-- On Korean boxes, 스킨 (seukin) means toner and 로션 (rosyeon) means a light moisturizer, so 'Skin & Lotion' on a box means toner, then lotion.
+- On Korean packaging, 스킨 (seukin) means toner and 로션 (rosyeon) means a light moisturizer, so 'Skin & Lotion' on a pack means toner, then lotion.
 - 'Choose by your skin, not by the word men: oily skin should check where alcohol sits in the ingredient list; shavers should check for fragrance (향료).'
 - A sun stick is for top-ups. For the morning layer, the AAD recommends SPF 30 or higher, broad spectrum; Korean labels add a PA rating for UVA.
 faqs:
@@ -62,7 +62,7 @@ internal_links:
 status: published
 ---
 
-Walk into Olive Young as a guy and you'll find a whole wall of products, most of which seem to promise everything at once. The short answer: Korean men's skincare is built around one product, the **올인원** (olinwon, all-in-one), and a good men's routine is just three steps: wash, one moisturizer, sunscreen. The trick is picking the version that suits your skin, and that's written on the back of the box, in Korean.
+Walk into Olive Young as a guy and you'll find a whole wall of products, most of which seem to promise everything at once. The short answer: Korean men's skincare is built around one product, the **올인원** (olinwon, all-in-one), and a good men's routine is just three steps: wash, one moisturizer, sunscreen. The trick is picking the version that suits your skin, and that's written on the back of the product, in Korean.
 
 Here's how to read the men's aisle without guessing.
 
@@ -79,15 +79,15 @@ Kotiful's catalog of Olive Young Korea products shows which brands make up most 
 
 So "men's skincare" at Olive Young mostly means all-in-ones, cleansers and styling products. Plenty of unisex products suit men just as well, which is why the label matters more than the logo.
 
-## Six Korean words on men's boxes
+## Six Korean words on men's products
 
-Product names on English listings are usually translated, but Korean law requires the box itself to be labeled in Korean. Here are six words worth knowing, most of them taken straight from Olive Young Korea product data for the brands above.
+Product names on English listings are usually translated, but Korean law requires the product itself to be labeled in Korean. Here are six words worth knowing, most of them taken straight from Olive Young Korea product data for the brands above.
 
 ![The men's aisle in six Korean words: all-in-one, toner, lotion, moisturizing, fragrance, UV protection](card-1.png)
 
 - **올인원 (olinwon): all-in-one.** One bottle that does the job of toner and moisturizer. Ideal for Men's ingredient panel even uses **보습올인원** (boseup olinwon, "moisturizing all-in-one").
 - **스킨 (seukin): toner.** Yes, "skin." In Korea the watery first step is called skin, so Laneige Homme's "Active Water Skin" is a toner, not a face cream.
-- **로션 (rosyeon): lotion.** The light moisturizer after the toner. "Skin & Lotion" on a box means both steps: toner, then lotion.
+- **로션 (rosyeon): lotion.** The light moisturizer after the toner. "Skin & Lotion" on a pack means both steps: toner, then lotion.
 - **스킨밀크 (seukin milkeu): skin milk.** Ul-Os uses this for its milky all-in-one.
 - **향료 (hyangnyo): fragrance.** Find it in the ingredient list (전성분, jeonseongbun) if scent bothers your skin or your nose.
 - **자외선 차단 (jaoeseon chadan): UV protection.** On sunscreen, this is the function Korea's drug and cosmetics regulator, the MFDS, checks.
@@ -130,7 +130,7 @@ For products, look for "noncomedogenic" and keep the routine short. Our [acne-pr
 
 Look for the "Normal-to-Dry" versions where a brand makes them, or a two-step 스킨 + 로션 routine instead of a single light all-in-one.
 
-Not sure which box on the shelf fits your skin? This is where a scan helps: Kotiful scans the product, shows the ingredients in English and scores them for your skin type, so you're not stuck comparing two near-identical bottles by their bottle color.
+Not sure which product on the shelf fits your skin? This is where a scan helps: Kotiful scans the product, shows the ingredients in English and scores them for your skin type, so you're not stuck comparing two near-identical bottles by their bottle color.
 
 ## Sunscreen for men: stick, cream or tone-up?
 
@@ -162,9 +162,9 @@ That's about five minutes, start to finish.
 
 ## Buying for him? What to check on the label
 
-Gifts are where men's skincare goes wrong, because the box gets picked for looks. Before you pay:
+Gifts are where men's skincare goes wrong, because the packaging gets picked for looks. Before you pay:
 
-- **Is it an all-in-one or a Skin & Lotion?** An all-in-one replaces two steps. "Skin & Lotion" means toner, then lotion, so check whether the box holds one bottle or two.
+- **Is it an all-in-one or a Skin & Lotion?** An all-in-one replaces two steps. "Skin & Lotion" means toner, then lotion, so check whether the pack holds one bottle or two.
 - **Is there 향료 (fragrance)?** If he shaves daily or has reactive skin, fragrance-free keeps it simple.
 - **Which version?** Brands like Ul-Os make Oily-Combination and Normal-to-Dry versions that look almost identical.
 - **Does it fit the budget?** Olive Young Korea list prices recorded on Kotiful's brand pages on December 11, 2026: Dashu Men's Aqua Real Moist All-in-One Cream 153ml ₩12,600; Ideal for Men Perfect All In One 150ml ₩16,800; Ul-Os All In One Skin Milk 200ml ₩23,700. Prices change with sales, so check the shelf tag.
@@ -177,4 +177,4 @@ This is general information, not medical advice. If shaving bumps, acne or a ras
 
 올인원 is all-in-one. 스킨 is toner, 로션 is lotion. Check the back for alcohol if you're oily and 향료 if you shave. Wear SPF 30+ with a PA rating, and carry a stick.
 
-When the box in your hand is all Hangul, [scan the product with Kotiful](https://kotiful.app/skincare-scanner?utm_source=blog&utm_medium=organic&utm_campaign=olive-young-for-men): English ingredients and a score for your skin type in seconds. It's for iPhone, it works on skincare products (not cologne), and the first 5 scans are free.
+When the product in your hand is all Hangul, [scan the product with Kotiful](https://kotiful.app/skincare-scanner?utm_source=blog&utm_medium=organic&utm_campaign=olive-young-for-men): English ingredients and a score for your skin type in seconds. It's for iPhone, it works on skincare products (not cologne), and the first 5 scans are free.

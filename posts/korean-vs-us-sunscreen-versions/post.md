@@ -112,7 +112,7 @@ One more detail people skip: a blind panel found no major texture or scent diffe
 
 ## Why do two versions exist at all?
 
-Because the two countries put sunscreen in different legal boxes.
+Because the two countries put sunscreen in different legal categories.
 
 In Korea, sunscreens are regulated as cosmetics, which the Korea Times says allows a wider range of UV filters. In the US, the [FDA regulates sunscreen as an over-the-counter drug](https://www.fda.gov/drugs/understanding-over-counter-medicines/questions-and-answers-fda-posts-deemed-final-order-and-proposed-order-over-counter-sunscreen). A US sunscreen has to use active ingredients from the FDA's sunscreen monograph, a fixed list.
 
@@ -135,7 +135,7 @@ Here's the side-by-side. Each list below comes from the brand's own page or a re
 Two things jump out:
 
 1. **Round Lab's two versions aren't even the same type of sunscreen.** The Korean one uses four organic (chemical) filters; the US one is zinc oxide only.
-2. **Innisfree's Korean version changes depending on where you look.** Two retailers list different filter sets for the same product name: one shows nano zinc oxide, nano titanium dioxide, bemotrizinol, Diethylamino Hydroxybenzoyl Hexyl Benzoate and Ethylhexyl Triazone; another shows nano zinc oxide, Ethylhexyl Methoxycinnamate, Ethylhexyl Salicylate, Homosalate and bemotrizinol. Formulas get updated and regional editions exist. That's exactly why the box in your hand beats any list online.
+2. **Innisfree's Korean version changes depending on where you look.** Two retailers list different filter sets for the same product name: one shows nano zinc oxide, nano titanium dioxide, bemotrizinol, Diethylamino Hydroxybenzoyl Hexyl Benzoate and Ethylhexyl Triazone; another shows nano zinc oxide, Ethylhexyl Methoxycinnamate, Ethylhexyl Salicylate, Homosalate and bemotrizinol. Formulas get updated and regional editions exist. That's exactly why the product in your hand beats any list online.
 
 This is where an app earns its spot on your phone. If you're holding a Korean tube with a wall of Hangul on the back, [Kotiful](https://kotiful.app/skincare-ingredient-checker?utm_source=blog&utm_medium=organic&utm_campaign=korean-vs-us-sunscreen-versions) scans the product with your iPhone camera and lists every ingredient in English, so you can check the filters on that exact pack.
 

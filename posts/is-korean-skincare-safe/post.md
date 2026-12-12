@@ -96,13 +96,13 @@ In the EU, the main framework is [Regulation (EC) No 1223/2009](https://single-m
 
 Sources for each row are in the sections below.
 
-## Labels: what must be on the box?
+## Labels: what must be on the packaging?
 
 Korea's Cosmetics Act (Article 10) requires the outer package to list "all ingredients used in manufacturing" the product, apart from exceptions such as trace ingredients, plus the use-by date, batch number and, for functional cosmetics, the words "functional cosmetic" or the MFDS logo. Article 12 says the label must be in readable Korean.
 
 The FDA's [labeling guide](https://www.fda.gov/cosmetics/cosmetics-labeling-regulations/cosmetics-labeling-guide) requires ingredients in descending order of predominance, in English. Fragrance and flavor can be declared simply as "fragrance" and "flavor."
 
-That's why a Korean box and a US box for the "same" product can look so different. Each follows its own country's rules. If you're checking for fragrance, our guide to [향료 (hyangnyo) on Korean labels](/ingredients/fragrance) shows where it appears.
+That's why a Korean pack and a US pack for the "same" product can look so different. Each follows its own country's rules. If you're checking for fragrance, our guide to [향료 (hyangnyo) on Korean labels](/ingredients/fragrance) shows where it appears.
 
 ## Ingredient bans and limits: how the lists work
 
@@ -118,7 +118,7 @@ So if you see a headline comparing ban counts between countries, be careful: the
 
 ## Pre-approval: Korean functional cosmetics vs US OTC sunscreens
 
-Korea does something the US doesn't for ordinary cosmetics: it reviews certain claims before sale. Under Article 4 of the Cosmetics Act, products making a functional claim, such as brightening, wrinkle improvement or UV protection, must be reviewed by or reported to the MFDS. The [MFDS](https://www.mfds.go.kr/eng/wpge/m_24/de011005l001.do) lists a 60-day review period for new applications. Our guide to [the 기능성 box on Korean labels](/blog/korean-functional-cosmetics-meaning) decodes all 11 functional categories.
+Korea does something the US doesn't for ordinary cosmetics: it reviews certain claims before sale. Under Article 4 of the Cosmetics Act, products making a functional claim, such as brightening, wrinkle improvement or UV protection, must be reviewed by or reported to the MFDS. The [MFDS](https://www.mfds.go.kr/eng/wpge/m_24/de011005l001.do) lists a 60-day review period for new applications. Our guide to [the 기능성 mark on Korean labels](/blog/korean-functional-cosmetics-meaning) decodes all 11 functional categories.
 
 In the US, sunscreen is the exception to the no-approval rule, because it's regulated as an [over-the-counter drug](https://www.fda.gov/drugs/understanding-over-counter-medicines/questions-and-answers-fda-posts-deemed-final-order-and-proposed-order-over-counter-sunscreen) under a monograph listing which UV filters can be used. That list moves slowly. In June 2026, the FDA added bemotrizinol, a UV filter that has been used for years, which [The Korea Times](https://www.koreatimes.co.kr/world/20260813/us-finally-approves-new-uv-filter-can-it-catch-up-with-k-beauty) reported as the first new US sunscreen filter in more than two decades.
 
@@ -151,7 +151,7 @@ Those versions can differ. Consumer Reports [tested six sunscreens](https://www.
 
 At the US border, the FDA says imported cosmetics are [subject to examination](https://www.fda.gov/cosmetics/cosmetics-international-activities/cosmetics-importers) by Customs and Border Protection, and products that appear adulterated or misbranded can be refused. It also notes that not every shipment is inspected.
 
-If the box you're holding is the Korean version, the full ingredient list is there, just in Hangul. Point your iPhone camera at the product and Kotiful shows the ingredients in English and checks them against your own avoid list.
+If the product you're holding is the Korean version, the full ingredient list is there, just in Hangul. Point your iPhone camera at the product and Kotiful shows the ingredients in English and checks them against your own avoid list.
 
 ## So, is Korean skincare safe?
 

@@ -146,14 +146,14 @@ For the bigger picture of who checks Korean cosmetics, see [Is Korean skincare s
 
 If you're sensitive to fragrance, Korea's own label rule may help you more than the 20 list. Since January 1, 2020, MFDS has required 25 fragrance allergens to be named on the label instead of hiding inside the single word 향료 (*hyangnyo*, fragrance). Our [fragrance guide](/ingredients/fragrance) lists common ones with their Korean label names.
 
-The full ingredient list on a Korean box is called 전성분 (*jeonseongbun*, "all ingredients"). If you're new to reading one, start with [how to read Korean skincare labels](/for/how-to-read-korean-skincare-labels).
+The full ingredient list on a Korean product is called 전성분 (*jeonseongbun*, "all ingredients"). If you're new to reading one, start with [how to read Korean skincare labels](/for/how-to-read-korean-skincare-labels).
 
 ## How do you use a caution list without panicking?
 
 ![Checklist card: how to use a caution list without panic](card-2.webp)
 
 1. **Pick your few.** Instead of 20 worries, choose the two or three ingredients that matter for *your* skin. Fragrance if you're sensitive. Specific preservatives if a dermatologist has told you you're allergic to them.
-2. **Find them in the 전성분.** Check the full Korean ingredient list on the back, not the front-of-box claims.
+2. **Find them in the 전성분.** Check the full Korean ingredient list on the back, not the front-of-pack claims.
 3. **Remember the limits.** Korea caps preservatives and UV filters, so a flagged paraben still has a legal ceiling.
 4. **Patch test anything new.** How your skin reacts tells you more than any list.
 

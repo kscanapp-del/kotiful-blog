@@ -28,7 +28,7 @@ faqs:
 - q: Does EWG green mean a product is safe?
   a: Not necessarily, in EWG's own words. Its FAQ says ratings don't account for exposure level or individual susceptibility, and that some ingredients have little public safety data because safety studies aren't required by law.
 - q: Is 'EWG all green' an official Korean certification?
-  a: No. EWG is a US nonprofit, and Korea's cosmetics rules are set by its Ministry of Food and Drug Safety (MFDS). The Korean mark to look for is the functional cosmetic (기능성화장품) box, which means a product's function was reviewed by or reported to MFDS.
+  a: No. EWG is a US nonprofit, and Korea's cosmetics rules are set by its Ministry of Food and Drug Safety (MFDS). The Korean mark to look for is the functional cosmetic (기능성화장품) mark, which means a product's function was reviewed by or reported to MFDS.
 - q: Why do some ingredients have 'limited' data on EWG?
   a: EWG's data availability rating reflects how many scientific studies exist on an ingredient. EWG notes that safety studies aren't required by law, so some ingredients have little or no public data.
 sources:
@@ -133,7 +133,7 @@ In practice, a green score doesn't tell you:
 
 - **How much is in the product.** The score is about the ingredient, not the dose in your jar.
 - **How your skin reacts.** EWG's "individual susceptibility" point: a low-hazard ingredient can still bother your particular skin.
-- **When it was scored.** Skin Deep product pages show when their data was last updated. A badge printed on a box years ago can't update itself.
+- **When it was scored.** Skin Deep product pages show when their data was last updated. A badge printed on a pack years ago can't update itself.
 - **How well it works.** Hazard and performance are different questions.
 
 ## Why do Korean brands print it, and what did Korea's regulator say?
@@ -152,11 +152,11 @@ And Korean apps? In a survey for a 2021 Korean master's thesis, Hwahae's feature
 
 ![Checklist card: 3 checks when a listing says EWG green](card-2.webp)
 
-1. **Read the 전성분 (*jeonseongbun*, "all ingredients").** That's the full ingredient list on the back, and it's the only part of the box that tells you what's inside. New to Korean labels? Start with [how to read Korean skincare labels](/for/how-to-read-korean-skincare-labels).
+1. **Read the 전성분 (*jeonseongbun*, "all ingredients").** That's the full ingredient list on the back, and it's the only part of the product that tells you what's inside. New to Korean labels? Start with [how to read Korean skincare labels](/for/how-to-read-korean-skincare-labels).
 2. **Check your own few ingredients.** Instead of trusting a color, look for the two or three ingredients that matter for *your* skin. For many sensitive-skin shoppers that's fragrance (향료, *hyangnyo*).
-3. **Look for Korea's own marks.** The [functional cosmetic box (기능성화장품)](/blog/korean-functional-cosmetics-meaning) means the product's function, such as brightening, wrinkle improvement or UV protection, was reviewed by or reported to MFDS. For the other claim words on Korean packs, such as 약산성 (weakly acidic) and 저자극 (low irritation), see our [label claims guide](/for/korean-skincare-label-claims).
+3. **Look for Korea's own marks.** The [functional cosmetic mark (기능성화장품)](/blog/korean-functional-cosmetics-meaning) means the product's function, such as brightening, wrinkle improvement or UV protection, was reviewed by or reported to MFDS. For the other claim words on Korean packs, such as 약산성 (weakly acidic) and 저자극 (low irritation), see our [label claims guide](/for/korean-skincare-label-claims).
 
-This is the moment a scanner helps: point Kotiful at the product, and you get every ingredient in English, checked against your own avoid list, whatever the front of the box says.
+This is the moment a scanner helps: point Kotiful at the product, and you get every ingredient in English, checked against your own avoid list, whatever the front of the pack says.
 
 This is general information, not medical advice. A dermatologist can help if you're not sure which ingredients your skin should avoid.
 

@@ -122,7 +122,7 @@ One honest limit: these figures tell you *what* is on labels, not *why*. We can'
 
 ## Why do formulators add alcohol to sunscreen?
 
-Brands rarely explain individual ingredients on the box, so the best neutral reference is the ingredient dictionary run by the Korea Cosmetic Association (KCIA). It describes [변성알코올 (alcohol denat)](http://kcia.or.kr/cid/search/ingd_view.php?no=532) as ethyl alcohol denatured with one or more denaturing agents, and lists five jobs it can do in a cosmetic:
+Brands rarely explain individual ingredients on the product, so the best neutral reference is the ingredient dictionary run by the Korea Cosmetic Association (KCIA). It describes [변성알코올 (alcohol denat)](http://kcia.or.kr/cid/search/ingd_view.php?no=532) as ethyl alcohol denatured with one or more denaturing agents, and lists five jobs it can do in a cosmetic:
 
 - **Solvent:** it dissolves other ingredients.
 - **Viscosity-decreasing agent:** it makes a formula thinner and runnier.

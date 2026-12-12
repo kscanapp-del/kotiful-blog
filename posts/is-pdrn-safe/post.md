@@ -58,7 +58,7 @@ internal_links:
 status: published
 ---
 
-PDRN went from a clinic injection to the front of a lot of serum boxes at Olive Young, usually with the words "salmon DNA" somewhere nearby. If your first thought was "is that safe to put on my face?", you're asking the right question, and the answer has more "we don't know" in it than the marketing does.
+PDRN went from a clinic injection to the front of a lot of serums at Olive Young, usually with the words "salmon DNA" somewhere nearby. If your first thought was "is that safe to put on my face?", you're asking the right question, and the answer has more "we don't know" in it than the marketing does.
 
 **Short answer:** PDRN (polydeoxyribonucleotide) has a decent safety record as a medical product, mostly in injected and wound-healing use. For the topical serums you can buy, the safety and effectiveness data are thin. There's no pregnancy-specific data that we could find, and because PDRN comes from fish, people with fish allergies should talk to an allergist before trying it. On a Korean label, look for **Sodium DNA (소듐디엔에이)**.
 
