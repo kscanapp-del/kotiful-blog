@@ -59,6 +59,7 @@ sources:
 - name: Consumer Reports, Does Korean Sunscreen Work Better?
   url: https://www.consumerreports.org/health/sunscreens/does-korean-sunscreen-work-better-a2100639078/
 internal_links:
+- /blog/incheon-airport-duty-free-vs-olive-young
 - /guides/korean-skincare-carry-on
 - /guides/seoul-beauty-shopping
 - /guides/olive-young-shopping-list
@@ -140,6 +141,8 @@ Customs allowances are about value. Your flight's liquid rules are about volume 
 Your receipts do two jobs. In Korea, they're how you claim the VAT refund (see our [Olive Young tax refund guide](/blog/olive-young-tax-refund)). At home, they show customs what you paid. Keep them together in your hand luggage.
 
 Two more pages to plan the haul itself: the [Olive Young shopping list](/guides/olive-young-shopping-list) and our guide to [Seoul beauty shopping](/guides/seoul-beauty-shopping). Buying for friends? See [Korean skincare souvenirs](/blog/korean-skincare-souvenirs), and if you're still packing, [what skincare to bring to Korea](/blog/what-skincare-to-pack-for-korea).
+
+Shopping at the airport on the way out? Our [Incheon duty free vs Olive Young guide](/blog/incheon-airport-duty-free-vs-olive-young) compares the two.
 
 Your allowance is finite, so spend it on things that suit your skin. In the store, [Kotiful](https://kotiful.app/?utm_source=blog&utm_medium=organic&utm_campaign=korean-skincare-customs-allowance) scans Korean skincare products with your iPhone camera and shows the ingredients in English, scored for your skin, with the Olive Young price.
 

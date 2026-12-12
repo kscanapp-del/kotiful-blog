@@ -45,6 +45,7 @@ sources:
 - name: 'Kotiful catalog facts: 6,930 in-stock scored Olive Young skincare products (2026-12-11; method in our low-irritation fragrance post)'
   url: https://kotiful.app/blog/low-irritation-korean-skincare-fragrance
 internal_links:
+- /blog/incheon-airport-duty-free-vs-olive-young
 - /guides/olive-young-shopping-list
 - /blog/olive-young-for-men
 - /blog/korean-skincare-customs-allowance
@@ -135,6 +136,8 @@ For the UK, Australia, Taiwan and Canada, see [how much skincare you can bring b
 Gifts bought at Olive Young follow the same tax refund rules as anything else. Per [VisitKorea](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140736): you must not be a Korean citizen and be staying under six months, each receipt must be 15,000 won or more, products must be new and unopened, and you must leave Korea within three months of buying.
 
 That "unopened" rule is a nice coincidence for gifts: keep them sealed for the refund, and they're nicer to give, too. Full steps in our [Olive Young tax refund guide](/blog/olive-young-tax-refund).
+
+Ran out of time in the city? Our [Incheon Airport duty free vs Olive Young guide](/blog/incheon-airport-duty-free-vs-olive-young) shows where to shop before your flight.
 
 ![Checklist card: before you wrap a Korean skincare gift](card-2.webp)
 

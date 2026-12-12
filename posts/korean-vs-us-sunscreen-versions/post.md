@@ -69,6 +69,7 @@ sources:
 - name: Wikipedia, Bisoctrizole
   url: https://en.wikipedia.org/wiki/Bisoctrizole
 internal_links:
+- /blog/what-skincare-to-pack-for-korea
 - /guides/korean-sunscreen-guide
 - /best/korean-sunscreen
 - /brands/beauty-of-joseon
@@ -172,6 +173,8 @@ Our [Korean sunscreen guide](/guides/korean-sunscreen-guide) explains the PA++++
 That depends where you are and what you're comfortable with. Here's what the official and press sources say, and nothing more. This isn't legal advice.
 
 **If you're traveling to Korea:** the Korean-market versions are the ones Consumer Reports had to order from overseas. Our [best Korean sunscreen list](/best/korean-sunscreen) and the brand pages for [Beauty of Joseon](/brands/beauty-of-joseon) and [Round Lab](/brands/round-lab) show what Olive Young Korea stocks. Bringing it home is a customs and FDA question; read the official pages for your country.
+
+Deciding what to pack and what to buy there? See [what skincare to pack for Korea](/blog/what-skincare-to-pack-for-korea).
 
 **If you live in the US and shop online:** As of May 29, 2026, [Olive Young Global](https://help.global.oliveyoung.com/hc/en-us/articles/16778310915855--Notice-Launch-of-New-U-S-Exclusive-Service-and-Changes-to-Operating-Policies-May-29-2026-PST) stopped shipping to the US; US orders go through Olive Young US. The Asia Business Daily counted [797 sun care items on the Global mall vs 92 on the US mall](https://view.asiae.co.kr/en/article/2026060914551039885), and an Olive Young representative said the reduction "is a result of complying with U.S. FDA regulations."
 

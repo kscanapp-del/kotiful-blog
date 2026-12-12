@@ -45,6 +45,7 @@ sources:
 - name: The Korea Times, Olive Young's 2026 sales to foreign customers top $727 mil. by Aug. (2026-08-31)
   url: https://koreatimes.co.kr/business/companies/20260831/olive-youngs-2026-sales-to-foreign-customers-top-727-mil-by-aug
 internal_links:
+- /blog/korean-skincare-souvenirs
 - /guides/olive-young-first-time
 - /guides/olive-young-sale-guide
 - /guides/myeongdong-olive-young
@@ -105,6 +106,8 @@ Instant refund stops at 1,000,000 won per payment. Above that, VisitKorea descri
 **Airport or port terminal.** "There is no purchase amount limit during the stay," VisitKorea says. You use a counter or kiosk, and you may need to "Show the purchased goods and VAT refund receipts to the customs officer" to get the export approval stamp. Refunds go "automatically to your international credit card, Alipay, or WeChat Pay within one to two months." At Incheon, VisitKorea's [tax refund guide](https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?vcontsId=248765) (dated October 2025) puts the refund counter near Gate 28 (3F) in Terminal 1 and near Gates 225, 249 and 274 (3F) in Terminal 2, with unstaffed kiosks open 24 hours.
 
 That airport step is why the unopened rule matters. If you claim later, keep those products sealed and reachable, not buried in checked luggage, until you're done at the refund counter.
+
+Buying gifts? Our [Korean skincare souvenirs guide](/blog/korean-skincare-souvenirs) covers what to pick and how the refund applies to them.
 
 ![Decoder card: which refund route for which receipt size](card-2.png)
 

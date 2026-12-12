@@ -52,6 +52,8 @@ sources:
 - name: 'Kotiful: Korean sunscreens explained'
   url: https://kotiful.app/guides/korean-sunscreen-guide
 internal_links:
+- /blog/korean-skincare-souvenirs
+- /blog/korea-winter-skincare-for-travelers
 - /for/olive-young-oily-skin
 - /for/olive-young-acne-prone-skin
 - /best/korean-sun-stick
@@ -130,6 +132,8 @@ For products, look for "noncomedogenic" and keep the routine short. Our [acne-pr
 
 Look for the "Normal-to-Dry" versions where a brand makes them, or a two-step 스킨 + 로션 routine instead of a single light all-in-one.
 
+In Korea in winter? Our [Korea winter skincare guide](/blog/korea-winter-skincare-for-travelers) covers dry-weather tips.
+
 Not sure which product on the shelf fits your skin? This is where a scan helps: Kotiful scans the product, shows the ingredients in English and scores them for your skin type, so you're not stuck comparing two near-identical bottles by their bottle color.
 
 ## Sunscreen for men: stick, cream or tone-up?
@@ -170,6 +174,8 @@ Gifts are where men's skincare goes wrong, because the packaging gets picked for
 - **Does it fit the budget?** Olive Young Korea list prices recorded on Kotiful's brand pages on December 11, 2026: Dashu Men's Aqua Real Moist All-in-One Cream 153ml ₩12,600; Ideal for Men Perfect All In One 150ml ₩16,800; Ul-Os All In One Skin Milk 200ml ₩23,700. Prices change with sales, so check the shelf tag.
 
 If you're building a whole haul, our [Olive Young shopping list](/guides/olive-young-shopping-list) helps you plan the rest.
+
+Buying for several people? Our [Korean skincare souvenirs guide](/blog/korean-skincare-souvenirs) has a gift-or-skip grid.
 
 This is general information, not medical advice. If shaving bumps, acne or a rash won't settle, a dermatologist can tell you what's going on and what to use.
 

@@ -41,6 +41,7 @@ sources:
 - name: VisitKorea (Korea Tourism Organization), Duty-free shopping and tax refund (updated 2026-10-19)
   url: https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140736
 internal_links:
+- /blog/incheon-airport-duty-free-vs-olive-young
 - /guides/korean-skincare-carry-on
 - /guides/olive-young-shopping-list
 - /blog/korean-vs-us-sunscreen-versions
@@ -136,6 +137,8 @@ Two things to know before you fill that empty space:
 
 - **Tax refund.** Visitors who aren't Korean citizens and stay under six months can claim back VAT on receipts of 15,000 won or more, and products must be new and unopened, per [VisitKorea](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140736). Our [Olive Young tax refund guide](/blog/olive-young-tax-refund) walks through instant vs airport refunds.
 - **Customs at home.** Your haul counts toward your home country's allowance. [How much skincare you can bring back from Korea](/blog/korean-skincare-customs-allowance) has the numbers for the US, UK, Australia, Singapore, Hong Kong, Taiwan and Canada.
+
+Leaving a gap for the airport? Our [Incheon duty free vs Olive Young guide](/blog/incheon-airport-duty-free-vs-olive-young) covers what's before and after security.
 
 ![Checklist card: pack these before you fly to Korea](card-2.webp)
 

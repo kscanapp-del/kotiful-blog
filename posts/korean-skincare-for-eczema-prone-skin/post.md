@@ -54,6 +54,7 @@ sources:
 - name: Korea Cosmetic Association (KCIA) ingredient dictionary
   url: https://kcia.or.kr/cid/search/ingd_list.php
 internal_links:
+- /blog/korea-winter-skincare-for-travelers
 - /ingredients/fragrance
 - /ingredients/ceramides
 - /ingredients/panthenol
@@ -143,6 +144,8 @@ A ceramide or panthenol product that also lists 향료 still fails check number 
 A multi-step Korean routine means a lot of new ingredients at once. Every extra product is one more ingredient list to check, and one more place for fragrance or a preservative you react to. If your skin flares, a long routine also makes it hard to tell which product caused it.
 
 The guidance points toward a short loop instead: a gentle wash (an emollient rather than soap, per the NHS), a fragrance-free moisturizer used often, and sunscreen. The NHS says to keep using emollients even when the skin looks better, and not to share them.
+
+Visiting Korea in winter? Our [Korea winter skincare guide](/blog/korea-winter-skincare-for-travelers) covers the cold, dry months.
 
 ## Patch testing and flare days
 
