@@ -1,8 +1,8 @@
 ---
-title: 'Olive Young Tax Refund: Instant vs Airport, Step by Step'
+title: 'Korea Tax Refund at Olive Young: Instant vs Airport'
 slug: olive-young-tax-refund
-description: 'Olive Young tax refund for tourists: the 15,000 won minimum, instant refund limits, when to claim at the airport instead, and mistakes that cost you money.'
-h1: 'Olive Young Tax Refund: At the Till, at the Airport, or Not at All?'
+description: 'Korea tax refund at Olive Young for tourists: the 15,000 won minimum, instant refund limits, when to claim at the airport instead, and mistakes that cost you money.'
+h1: 'Korea Tax Refund at Olive Young: At the Till, at the Airport, or Not at All?'
 topic: olive-young
 primary_keyword: olive young tax refund
 secondary_keywords:
@@ -10,7 +10,7 @@ secondary_keywords:
 - korea tax refund minimum purchase cosmetics
 - tax free shopping korea passport olive young
 date_published: '2026-12-11'
-date_modified: '2026-12-12'
+date_modified: '2026-12-13'
 author: Kotiful Editorial
 hero_image: hero.webp
 hero_alt: Checklist of passport, receipt, counter and airport for an Olive Young tax refund in Korea

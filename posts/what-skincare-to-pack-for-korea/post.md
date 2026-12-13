@@ -1,8 +1,8 @@
 ---
-title: What Skincare to Bring to Korea (and What to Buy There)
+title: 'What to Pack for Korea: Skincare to Bring, and What to Buy There'
 slug: what-skincare-to-pack-for-korea
-description: 'What skincare to bring to Korea: pack what you can''t replace, buy what''s easy to try. A pack-or-buy table by product type, plus season and liquids tips.'
-h1: What Skincare to Bring to Korea, and What to Leave for Olive Young
+description: 'What to pack for Korea, skincare edition: pack what you can''t replace, buy what''s easy to try. A pack-or-buy table by product type, plus season and liquids tips.'
+h1: 'What to Pack for Korea: the Skincare to Bring, and What to Leave for Olive Young'
 topic: seoul-shopping
 primary_keyword: what skincare to bring to korea
 secondary_keywords:
@@ -10,7 +10,7 @@ secondary_keywords:
 - korea packing list skincare
 - travel size skincare for korea trip
 date_published: '2026-12-12'
-date_modified: '2026-12-12'
+date_modified: '2026-12-13'
 author: Kotiful Editorial
 hero_image: hero.webp
 hero_alt: Checklist of four packing steps beside the title What to pack, what to buy in Korea
@@ -54,7 +54,7 @@ internal_links:
 status: published
 ---
 
-The worst-packed suitcase for a Korea trip is the full one: every bottle you own on the way out, no room for the Olive Young haul on the way back.
+When you work out what to pack for Korea, the skincare is the part to keep light. The worst-packed suitcase for a Korea trip is the full one: every bottle you own on the way out, no room for the Olive Young haul on the way back.
 
 **Short answer:** Bring small sizes of what you can't replace or can't risk changing mid-trip: anything prescribed, the sunscreen, cleanser and moisturizer your skin already tolerates, and products for a skin condition. Buy in Korea what's cheap to try and quick to use up, like sheet masks and toner pads. Leave full-size bottles at home.
 

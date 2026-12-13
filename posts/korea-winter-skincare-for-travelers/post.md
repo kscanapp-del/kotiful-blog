@@ -1,8 +1,8 @@
 ---
-title: 'Korea Winter Skincare: What the Cold Does to Your Skin'
+title: 'Korea in Winter: What to Pack for Your Skin'
 slug: korea-winter-skincare-for-travelers
-description: 'Korea winter skincare for travelers: what January''s cold, dry air means for your skin, a dermatologist-based trip routine, and Korean ingredient names.'
-h1: 'Korea Winter Skincare: A Traveler''s Guide to Cold, Dry Days'
+description: 'What to pack for Korea in winter, for your skin: what January''s cold, dry air means for your skin, a dermatologist-based trip routine, and Korean ingredient names.'
+h1: 'Korea in Winter: What Your Skin Needs and What to Pack'
 topic: seoul-shopping
 primary_keyword: korea winter skincare
 secondary_keywords:
@@ -10,7 +10,7 @@ secondary_keywords:
 - what skincare to pack for korea in winter
 - korean moisturizer for cold weather
 date_published: '2026-12-12'
-date_modified: '2026-12-12'
+date_modified: '2026-12-13'
 author: Kotiful Editorial
 hero_image: hero.webp
 hero_alt: 'Checklist of thicker cream, lip balm, short warm showers and sunscreen beside the title Korea in winter: what it does to your skin'
@@ -52,7 +52,7 @@ internal_links:
 status: published
 ---
 
-Pack for a Korean winter and you'll pack a coat, gloves and a hat. Most people forget their skin is going too.
+Pack for Korea in winter and you'll pack a coat, gloves and a hat. Most people forget their skin is going too, so here's what to pack for it.
 
 **Short answer:** Korean winters are cold, and January is one of the two least humid months of the year, with monthly mean humidity of 30-50%. Pack or buy a thicker cream, carry lip balm, keep showers short and warm, moisturize right after, and keep wearing sunscreen. If you buy a Korean cream, look for the moisturizing ingredients dermatologists name, and check the list for fragrance.
 

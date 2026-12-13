@@ -1,7 +1,7 @@
 ---
-title: Incheon Airport Duty Free Skincare vs Olive Young
+title: 'Incheon Duty Free vs Olive Young: Skincare on Departure Day'
 slug: incheon-airport-duty-free-vs-olive-young
-description: 'Incheon Airport duty free skincare vs Olive Young: which is before security, what''s after it, arrival duty free, and how to compare prices without guesswork.'
+description: 'Incheon duty free skincare vs Olive Young: which is before security, what''s after it, arrival duty free, and how to compare prices without guesswork.'
 h1: 'Incheon Airport Duty Free vs Olive Young: Where to Buy Skincare on Departure Day'
 topic: seoul-shopping
 primary_keyword: incheon airport duty free skincare
@@ -10,7 +10,7 @@ secondary_keywords:
 - is duty free cheaper than olive young
 - incheon arrival duty free cosmetics
 date_published: '2026-12-12'
-date_modified: '2026-12-12'
+date_modified: '2026-12-13'
 author: Kotiful Editorial
 hero_image: hero.webp
 hero_alt: 'The Korean word 올리브영 (Olive Young) beside the title Incheon: Olive Young or duty free?'

@@ -1,8 +1,8 @@
 ---
-title: Is PDRN Safe? Fish Allergy, Pregnancy and Label Names
+title: 'Is Salmon PDRN Safe? Side Effects, Fish Allergy, Pregnancy'
 slug: is-pdrn-safe
-description: Is PDRN safe in skincare? What studies cover (mostly injections), what's unknown about fish allergy and pregnancy, and how PDRN is named on Korean labels.
-h1: Is PDRN safe? What's known, what isn't, and how to spot it on a Korean label
+description: Is salmon PDRN safe in skincare? Side effects in the studies (mostly injections), unknowns on fish allergy and pregnancy, and Korean label names.
+h1: "Is salmon PDRN safe? Side effects, what's known, and how to spot it on a Korean label"
 topic: ingredients
 primary_keyword: is pdrn safe
 secondary_keywords:

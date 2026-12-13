@@ -1,8 +1,8 @@
 ---
-title: 'Korean Skincare Souvenirs: Gifts for Skin You Don''t Know'
+title: 'Korea Souvenirs: Skincare Gifts for Skin You Don''t Know'
 slug: korean-skincare-souvenirs
-description: 'Korean skincare souvenirs that work as gifts: what to give and skip when you don''t know their skin, the fragrance check, and how gifts count at customs.'
-h1: 'Korean Skincare Souvenirs: What to Give When You Don''t Know Their Skin'
+description: 'Korea souvenirs from the skincare aisle: what to give and skip when you don''t know their skin, the fragrance check, and how gifts count at customs.'
+h1: 'Korea Souvenirs: Skincare Gifts When You Don''t Know Their Skin'
 topic: seoul-shopping
 primary_keyword: korean skincare souvenirs
 secondary_keywords:
@@ -10,7 +10,7 @@ secondary_keywords:
 - k-beauty gifts for coworkers
 - olive young souvenirs
 date_published: '2026-12-12'
-date_modified: '2026-12-12'
+date_modified: '2026-12-13'
 author: Kotiful Editorial
 hero_image: hero.webp
 hero_alt: 'Title card: Korean skincare souvenirs for skin you don''t know, with the line gift or skip, the fragrance check, and why gifts count at customs'
@@ -57,7 +57,7 @@ internal_links:
 status: published
 ---
 
-Your coworker's skin is a stranger. You don't know if it's oily, if fragrance makes it itch, or if they already own six cleansers.
+The safest Korea souvenirs from the skincare aisle are sheet masks, hand cream and lip balm, because your coworker's skin is a stranger. You don't know if it's oily, if fragrance makes it itch, or if they already own six cleansers.
 
 **Short answer:** The easiest Korean skincare souvenirs to get right are things that are easy to use and quick to finish: sheet masks, hand cream and lip balm. Skip treatments like acid toners, retinol and strong serums unless you know the person's skin. Check the ingredient list for fragrance, keep gifts sealed, keep the receipt for the tax refund, and remember that gifts can count toward your customs allowance at home.
 

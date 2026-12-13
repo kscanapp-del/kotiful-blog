@@ -1,8 +1,8 @@
 ---
-title: 'EWG Green Grade on Korean Skincare: What It Means'
+title: 'EWG Rating on Korean Skincare: What the Green Grade Means'
 slug: ewg-green-grade-korean-skincare
 description: An EWG green claim on Korean skincare isn't a Korean certification. What EWG's scores measure, how EWG VERIFIED differs, and what to check instead.
-h1: '"EWG green grade" on Korean skincare: what the badge measures, and what it doesn''t'
+h1: 'EWG rating on Korean skincare: what the "green grade" badge measures, and what it doesn''t'
 topic: label-decoder
 primary_keyword: ewg green grade korean skincare
 secondary_keywords:
@@ -12,7 +12,7 @@ secondary_keywords:
 - ewg skin deep score meaning
 - what is ewg verified
 date_published: '2026-12-12'
-date_modified: '2026-12-12'
+date_modified: '2026-12-13'
 author: Kotiful Editorial
 hero_image: hero.webp
 hero_alt: Korean skincare ingredient label with the badge EWG GREEN? beside the title What does EWG green mean on Korean skincare?
@@ -71,7 +71,7 @@ internal_links:
 status: published
 ---
 
-That "EWG green" claim on a Korean skincare listing isn't a Korean certification. It points to a score in a US nonprofit's database, and that nonprofit says a low score doesn't necessarily mean a product is safe.
+That "EWG green" rating claim on a Korean skincare listing isn't a Korean certification. It points to a score in a US nonprofit's database, and that nonprofit says a low score doesn't necessarily mean a product is safe.
 
 **Short answer:** "EWG green grade" means a brand is saying its ingredients (or product) score in the low-hazard range, 1 to 2 on a 1-to-10 scale, in **Skin Deep**, a database run by the US nonprofit Environmental Working Group (EWG). It's a marketing claim, not a Korean government mark. It's also not the same as **EWG VERIFIED**, a separate mark from EWG with stricter requirements. The score doesn't account for how much of an ingredient is in the jar or how your skin reacts.
 
