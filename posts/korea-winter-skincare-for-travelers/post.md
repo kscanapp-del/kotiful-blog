@@ -1,7 +1,7 @@
 ---
 title: 'Korea in Winter: What to Pack for Your Skin'
 slug: korea-winter-skincare-for-travelers
-description: 'What to pack for Korea in winter, for your skin: what January''s cold, dry air means for your skin, a dermatologist-based trip routine, and Korean ingredient names.'
+description: 'What to pack for Korea in winter: what January''s cold, dry air means for your skin, a dermatologist-based trip routine, and Korean ingredient names.'
 h1: 'Korea in Winter: What Your Skin Needs and What to Pack'
 topic: seoul-shopping
 primary_keyword: korea winter skincare
