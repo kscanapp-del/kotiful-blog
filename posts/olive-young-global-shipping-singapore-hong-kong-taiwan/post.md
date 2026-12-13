@@ -70,6 +70,8 @@ sources:
 - name: "CJ Olive Young, Global business page"
   url: https://corp.oliveyoung.com/en/business/global
 internal_links:
+- /blog/olive-young-uk
+- /blog/olive-young-australia
 - /guides/olive-young-vs-online
 - /blog/korean-skincare-customs-allowance
 - /blog/olive-young-tax-refund
@@ -143,6 +145,8 @@ Three things the table can't show on its own:
 **What the days mean.** Olive Young's help center says picking and packing "usually takes 1 to 3 business days," and that products can be delayed by the manufacturer. Read 7-9 days as an estimate, not a promise.
 
 One surprising detail: the shipping page says Olive Young Global ships to "over 60 countries worldwide," while [CJ Olive Young's corporate page](https://corp.oliveyoung.com/en/business/global) lists a logistics network of "150+" countries served by the Global Mall. Both are Olive Young's own words. For your order, the shipping page is the one that matters.
+
+Ordering from Australia or the UK instead? See our [Olive Young Australia guide](/blog/olive-young-australia) and [Olive Young UK guide](/blog/olive-young-uk) for shipping and tax there.
 
 ## Singapore: tax at checkout, and why an old notice says 8%
 

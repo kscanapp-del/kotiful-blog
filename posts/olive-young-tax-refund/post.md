@@ -45,6 +45,7 @@ sources:
 - name: The Korea Times, Olive Young's 2026 sales to foreign customers top $727 mil. by Aug. (2026-08-31)
   url: https://koreatimes.co.kr/business/companies/20260831/olive-youngs-2026-sales-to-foreign-customers-top-727-mil-by-aug
 internal_links:
+- /blog/best-time-to-visit-korea-for-beauty-shopping
 - /blog/pay-at-olive-young-alipayhk-grabpay-gcash-line-pay
 - /blog/korean-skincare-souvenirs
 - /guides/olive-young-first-time
@@ -142,6 +143,8 @@ The fix for Day 1 is easy: add one more item to reach 15,000 won, or wait and bu
 ## Pair it with the sale calendar
 
 Tax refund stacks with whatever price you actually pay, so timing your trip around a sale helps twice. Our [Olive Young sale guide](/guides/olive-young-sale-guide) covers when the big sales run. If it's your first visit, [first time at Olive Young](/guides/olive-young-first-time) walks you through the store itself, and our [Myeongdong Olive Young guide](/guides/myeongdong-olive-young) helps you pick a branch. Planning more than one stop? See [Seoul beauty shopping](/guides/seoul-beauty-shopping). Flying out of Incheon? [Incheon Airport duty free vs Olive Young](/blog/incheon-airport-duty-free-vs-olive-young) covers the last places to shop before your flight.
+
+Still choosing dates? Our [best time to visit Korea for beauty shopping](/blog/best-time-to-visit-korea-for-beauty-shopping) planner lines up the sales with the weather.
 
 Before you queue, one practical tip: the tax refund saves you a few percent, but buying the wrong product costs you 100%. If a product is all Hangul, point your iPhone at the product and [Kotiful](https://kotiful.app/?utm_source=blog&utm_medium=organic&utm_campaign=olive-young-tax-refund) tells you in English what's inside and how it fits your skin.
 

@@ -60,6 +60,7 @@ sources:
 - name: 'European Commission: Ban on animal testing'
   url: https://single-market-economy.ec.europa.eu/sectors/cosmetics/ban-animal-testing_en
 internal_links:
+- /blog/olive-young-shopee-lazada-official-store
 - /blog/korean-pharmacy-skincare-for-tourists
 - /k-beauty
 - /for/korean-skincare-label-claims
@@ -153,6 +154,8 @@ A product sold in the US has to follow US rules, including an English label. If 
 Those versions can differ. Consumer Reports [tested six sunscreens](https://www.consumerreports.org/health/sunscreens/does-korean-sunscreen-work-better-a2100639078/), a Korean and a US formula from each of Beauty of Joseon, Innisfree and Round Lab, and found all three Korean formulas gave better protection than their US counterparts. The two versions used different UV filters. That's one test of three brands, not a rule, but it's a good reason to compare ingredient lists, not product names.
 
 At the US border, the FDA says imported cosmetics are [subject to examination](https://www.fda.gov/cosmetics/cosmetics-international-activities/cosmetics-importers) by Customs and Border Protection, and products that appear adulterated or misbranded can be refused. It also notes that not every shipment is inspected.
+
+Shopping on Shopee or Lazada in Southeast Asia? Our guide to [telling an official Olive Young store from a reseller](/blog/olive-young-shopee-lazada-official-store) covers the marketplaces' own signals.
 
 If the product you're holding is the Korean version, the full ingredient list is there, just in Hangul. Point your iPhone camera at the product and Kotiful shows the ingredients in English and checks them against your own avoid list.
 

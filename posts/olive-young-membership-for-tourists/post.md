@@ -46,6 +46,7 @@ sources:
 - name: VisitKorea (Korea Tourism Organization), Duty-free shopping and tax refund
   url: https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=140736
 internal_links:
+- /blog/olive-young-shopee-lazada-official-store
 - /blog/pay-at-olive-young-alipayhk-grabpay-gcash-line-pay
 - /blog/olive-young-in-singapore-hong-kong-taiwan-vs-korea
 - /blog/olive-young-global-shipping-singapore-hong-kong-taiwan
@@ -114,6 +115,8 @@ Coupon maximum discounts and expiry dates are printed on each coupon in your acc
 App bonus: Global's app offer gives 5 reward points on your first app sign-in (they expire in 14 days) and a 15% off coupon, capped at US$15, on orders over US$75 once you enable notifications ([event page](https://global.oliveyoung.com/event/detail?eventNo=EV230100113)).
 
 The catch for Americans: the same pages say "This site does not ship to the U.S. (50 U.S. states & D.C.)."
+
+Seen an Olive Young shop on Shopee or Lazada? Our guide to [whether it's official](/blog/olive-young-shopee-lazada-official-store) shows how to check before you buy.
 
 ## Olive Young US membership (O.Y MEMBERS)
 

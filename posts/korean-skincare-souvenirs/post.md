@@ -45,6 +45,7 @@ sources:
 - name: 'Kotiful catalog facts: 6,930 in-stock scored Olive Young skincare products (2026-12-11; method in our low-irritation fragrance post)'
   url: https://kotiful.app/blog/low-irritation-korean-skincare-fragrance
 internal_links:
+- /blog/jeju-skincare-souvenirs
 - /blog/olive-young-own-brands-list
 - /blog/olive-young-in-singapore-hong-kong-taiwan-vs-korea
 - /blog/incheon-airport-duty-free-vs-olive-young
@@ -105,6 +106,8 @@ Different people, different good bets:
 - **The K-beauty fan.** Ask for their wish list before you fly. They know their routine better than any shop assistant, and they'd rather have the one serum they wanted than three they didn't.
 - **The person who doesn't do skincare.** Hand cream and lip balm. No routine needed, and both get used.
 - **The men in your life.** Same rules; [Olive Young for men](/blog/olive-young-for-men) covers what to check on the products they're most likely to use.
+
+Going to Jeju too? Our [Jeju skincare souvenirs guide](/blog/jeju-skincare-souvenirs) shows how to read the Jeju ingredient names on the label.
 
 ## Gifts for a crowd: the office pack
 
