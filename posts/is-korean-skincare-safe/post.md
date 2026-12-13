@@ -60,6 +60,7 @@ sources:
 - name: 'European Commission: Ban on animal testing'
   url: https://single-market-economy.ec.europa.eu/sectors/cosmetics/ban-animal-testing_en
 internal_links:
+- /blog/korean-pharmacy-skincare-for-tourists
 - /k-beauty
 - /for/korean-skincare-label-claims
 - /guides/korean-sunscreen-guide
@@ -123,6 +124,8 @@ Korea does something the US doesn't for ordinary cosmetics: it reviews certain c
 In the US, sunscreen is the exception to the no-approval rule, because it's regulated as an [over-the-counter drug](https://www.fda.gov/drugs/understanding-over-counter-medicines/questions-and-answers-fda-posts-deemed-final-order-and-proposed-order-over-counter-sunscreen) under a monograph listing which UV filters can be used. That list moves slowly. In June 2026, the FDA added bemotrizinol, a UV filter that has been used for years, which [The Korea Times](https://www.koreatimes.co.kr/world/20260813/us-finally-approves-new-uv-filter-can-it-catch-up-with-k-beauty) reported as the first new US sunscreen filter in more than two decades.
 
 That's the surprising part of this whole comparison: for sunscreen, the US is the tougher gate. The same Korea Times report notes that several popular Korean formulas use filters that aren't approved as active ingredients in the US. In Korea, the MFDS [asks shoppers](https://www.korea.kr/news/healthView.do?newsId=148965990) to look for the functional marking for UV protection and to check both SPF and PA.
+
+Buying from a Korean pharmacy? Our [Korean pharmacy skincare guide](/blog/korean-pharmacy-skincare-for-tourists) decodes the cosmetic, quasi-drug and medicine labels you'll see there.
 
 ## MoCRA: what the US changed
 

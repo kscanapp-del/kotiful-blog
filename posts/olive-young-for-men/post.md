@@ -52,6 +52,7 @@ sources:
 - name: 'Kotiful: Korean sunscreens explained'
   url: https://kotiful.app/guides/korean-sunscreen-guide
 internal_links:
+- /blog/olive-young-own-brands-list
 - /blog/korean-skincare-souvenirs
 - /blog/korea-winter-skincare-for-travelers
 - /for/olive-young-oily-skin
@@ -80,6 +81,8 @@ Kotiful's catalog of Olive Young Korea products shows which brands make up most 
 - **[Dashu](https://kotiful.app/brands/dashu):** mostly hair styling and body wash. Of the 40 Dashu items that page lists, the only face moisturizer is an all-in-one cream.
 
 So "men's skincare" at Olive Young mostly means all-in-ones, cleansers and styling products. Plenty of unisex products suit men just as well, which is why the label matters more than the logo.
+
+Curious which brands on the shelf belong to Olive Young itself? See our [Olive Young own brands list](/blog/olive-young-own-brands-list).
 
 ## Six Korean words on men's products
 

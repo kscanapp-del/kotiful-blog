@@ -49,6 +49,7 @@ sources:
 - name: Korea Law Information (easylaw.go.kr), departure duty-free purchase limit abolished for Korean nationals (2022-03-18)
   url: https://www.easylaw.go.kr/CSA/template/hwp/csm/715/2-1-1-37/parsed/content.view.html
 internal_links:
+- /blog/is-there-watsons-in-korea
 - /blog/olive-young-tax-refund
 - /blog/korean-skincare-customs-allowance
 - /guides/korean-skincare-carry-on
@@ -74,6 +75,8 @@ Yes, one in each terminal, and the airport lists neither after security.
 Neither listing puts an Olive Young on the airside, after-security side. If you're early for a 7 a.m. flight, note the 06:00 opening time.
 
 What it's good for: the drugstore list you meant to finish in the city. Sunscreen refills, sheet masks for the office, the toner you liked. It's one store, so don't count on it for a full first-time haul; if you're still planning that, our [Myeongdong Olive Young guide](/guides/myeongdong-olive-young) helps you pick a big branch in town.
+
+Looking for the drugstore chain you know from home? Our post on [whether there's a Watsons in Korea](/blog/is-there-watsons-in-korea) explains what happened to it.
 
 ## What is airport duty free good for, skincare-wise?
 

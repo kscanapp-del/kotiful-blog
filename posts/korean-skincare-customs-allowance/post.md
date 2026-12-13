@@ -59,6 +59,7 @@ sources:
 - name: Consumer Reports, Does Korean Sunscreen Work Better?
   url: https://www.consumerreports.org/health/sunscreens/does-korean-sunscreen-work-better-a2100639078/
 internal_links:
+- /blog/olive-young-global-shipping-singapore-hong-kong-taiwan
 - /blog/incheon-airport-duty-free-vs-olive-young
 - /guides/korean-skincare-carry-on
 - /guides/seoul-beauty-shopping
@@ -113,6 +114,8 @@ In the US, the [FDA regulates sunscreen as an over-the-counter drug](https://www
 **Taiwan.** [Taiwan Customs](https://web.customs.gov.tw/etaipei/singlehtml/3396?cntId=5e14053a391049858903b4c6c8a2a65e) sets the exemption for personal and household goods at a total value of NT$35,000, in reasonable quantities and not for business use. Passengers carrying dutiable goods "exceeding their exemptions," or who are "in doubt," use the Red Channel.
 
 One rule worth knowing before you buy: Taiwan Customs says "Arriving passengers are not allowed to carry glass ampoule cosmetics without a prior approval from the TFDA" ([Items Subject to Other Regulations](https://web.customs.gov.tw/etaipei/singlehtml/3396?cntId=1c1ab06901934524b5c7494c42251bf7)). If you bought ampoule-format skincare and you're flying to Taiwan, check the packaging for glass ampoules before you pack, and read that page.
+
+Ordering online instead of carrying it home? Our [Olive Young Global shipping guide](/blog/olive-young-global-shipping-singapore-hong-kong-taiwan) covers parcels to Singapore, Hong Kong and Taiwan.
 
 ## Australia and the UK
 

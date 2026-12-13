@@ -49,6 +49,8 @@ sources:
 - name: 'FDA: Questions and answers on the OTC sunscreen orders (content current as of 2026-09-10)'
   url: https://www.fda.gov/drugs/understanding-over-counter-medicines/questions-and-answers-fda-posts-deemed-final-order-and-proposed-order-over-counter-sunscreen
 internal_links:
+- /blog/korean-pharmacy-skincare-for-tourists
+- /blog/korean-sunscreen-water-resistant-meaning
 - /for/how-to-read-korean-skincare-labels
 - /for/korean-skincare-label-claims
 - /ingredients/niacinamide
@@ -94,6 +96,8 @@ Either way, the review is limited. Article 4 says effectiveness is examined only
 
 Anything that isn't functional is a general cosmetic (일반화장품, ilban hwajangpum), as the [MFDS's Korean policy page](https://mfds.go.kr/wpge/m_639/de050601l001.do) puts it. A general cosmetic can be a great product. It just can't claim one of the functional jobs.
 
+Shopping in a Korean pharmacy rather than Olive Young? Our [Korean pharmacy skincare guide](/blog/korean-pharmacy-skincare-for-tourists) decodes the other label words you'll see there, such as 의약외품 (quasi-drug).
+
 ## The 11 functional categories, decoded
 
 The Cosmetics Act sets the broad groups, and Article 2 of its Enforcement Rule (화장품법 시행규칙) spells them out. The version we read, dated July 10, 2025 on a third-party law database ([nepla.ai](https://www.nepla.ai/law/%ED%99%94%EC%9E%A5%ED%92%88%EB%B2%95%20%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99/20250710)), lists 11 items. The [MFDS English page](https://www.mfds.go.kr/eng/wpge/m_24/de011005l001.do) groups the same list into skin and hair.
@@ -136,6 +140,8 @@ Sunscreen is where you'll see the mark most often. In a June 2026 consumer notic
 The same notice says a higher SPF doesn't raise protection in proportion. So SPF 50+ PA++++ is the top of the label scale, not a promise that it outperforms everything else by a mile.
 
 You'll see the same functional line on sunscreen listings online. A Dr.G sun cream [on 29CM](https://www.29cm.co.kr/products/3120280) shows "화장품법에 따른 기능성 화장품 심사(또는 보고)를 필함" in its details table.
+
+For the two water-resistance words you may also see on a Korean sunscreen, 내수성 and 지속내수성, see our [water-resistant Korean sunscreen guide](/blog/korean-sunscreen-water-resistant-meaning).
 
 ## What the 기능성 mark doesn't tell you
 

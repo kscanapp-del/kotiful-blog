@@ -51,6 +51,7 @@ sources:
 - name: 'AAD: How to test skin care products (updated 8/10/21)'
   url: https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products
 internal_links:
+- /blog/pregnancy-ingredients-korean-skincare-label
 - /ingredients/pdrn
 - /best/pdrn-korean-serum
 - /best/pdrn-korean-sunscreen
@@ -105,6 +106,8 @@ We couldn't find a study of topical PDRN in pregnancy or breastfeeding, and none
 The honest answer is: bring the ingredient list to your OB-GYN or midwife and let them weigh it.
 
 Our [pregnancy-safe Korean skincare guide](/guides/pregnancy-safe-korean-skincare) focuses on the ingredients that pregnancy guidance usually flags, mainly retinoids and hydroquinone. It's a label check, not medical clearance, and it doesn't rule PDRN in or out.
+
+To find retinoids, BHA and UV filters on a Korean ingredient list, see our [pregnancy label-reading guide](/blog/pregnancy-ingredients-korean-skincare-label).
 
 ## How does PDRN appear on a Korean label?
 

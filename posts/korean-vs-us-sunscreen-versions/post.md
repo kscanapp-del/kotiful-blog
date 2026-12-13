@@ -69,6 +69,8 @@ sources:
 - name: Wikipedia, Bisoctrizole
   url: https://en.wikipedia.org/wiki/Bisoctrizole
 internal_links:
+- /blog/pregnancy-ingredients-korean-skincare-label
+- /blog/korean-sunscreen-water-resistant-meaning
 - /blog/what-skincare-to-pack-for-korea
 - /guides/korean-sunscreen-guide
 - /best/korean-sunscreen
@@ -133,6 +135,8 @@ Here's the side-by-side. Each list below comes from the brand's own page or a re
 
 "On the FDA list" means the filter appears among the 16 sunscreen actives the FDA names on its sunscreen Q&A page (avobenzone, homosalate, octisalate, octocrylene, zinc oxide, titanium dioxide and others), plus bemotrizinol, added in 2026.
 
+Pregnant and checking filters? Our [pregnancy label-reading guide](/blog/pregnancy-ingredients-korean-skincare-label) lists the Korean names for zinc oxide, titanium dioxide and benzophenone-3.
+
 Two things jump out:
 
 1. **Round Lab's two versions aren't even the same type of sunscreen.** The Korean one uses four organic (chemical) filters; the US one is zinc oxide only.
@@ -167,6 +171,8 @@ Save this. Five signs, in the order you'll spot them:
 5. **Korean text on the pack.** Look for 자외선 차단 (jaoeseon chadan), "UV protection." A label written for Korea will be in Korean; a US label will be in English. (A Korean pack with an English sticker over it is still a Korean pack.)
 
 Our [Korean sunscreen guide](/guides/korean-sunscreen-guide) explains the PA++++ grades and how to read the back of the tube; this post is only about telling the two versions apart.
+
+Seeing 내수성 or 지속내수성 on a Korean tube? Our [water-resistant Korean sunscreen guide](/blog/korean-sunscreen-water-resistant-meaning) decodes both words.
 
 ## Should you buy the Korean version?
 

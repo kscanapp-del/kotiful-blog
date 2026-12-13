@@ -41,6 +41,8 @@ sources:
 - name: VisitKorea (Korea Tourism Organization), Duty-free shopping and tax refund (updated 2026-10-19)
   url: https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140736
 internal_links:
+- /blog/is-there-watsons-in-korea
+- /blog/buying-korean-skincare-for-humid-weather
 - /blog/incheon-airport-duty-free-vs-olive-young
 - /guides/korean-skincare-carry-on
 - /guides/olive-young-shopping-list
@@ -76,6 +78,8 @@ If one row matters most, it's sunscreen. Some brands sell a different formula in
 
 For what to put in the basket once you're there, our [Olive Young shopping list](/guides/olive-young-shopping-list) has the categories worth buying.
 
+Used to topping up at Watsons or Guardian at home? Read [is there Watsons in Korea?](/blog/is-there-watsons-in-korea) before you plan to buy there.
+
 ## Why bring what you trust instead of buying it all there?
 
 Here's the surprising part. When dermatologists suggest testing a new skincare product, the [American Academy of Dermatology](https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products) describes putting it on a small spot "twice daily for seven to 10 days" before you use it properly. That's longer than plenty of Korea trips.
@@ -103,6 +107,8 @@ Korea's weather changes what your skin wants, and it changes a lot. The [Korea M
 These are monthly means across Korea, not a forecast for your days in Seoul. Check the forecast the week you fly.
 
 For winter, the AAD's [winter skin survival kit](https://www.aad.org/public/everyday-care/skin-care-basics/care/winter-skin-survival-kit) points to "creams, oils, or balms," because "thicker formulations typically pack more moisture," and to sunscreen "year-round on areas not covered by clothing." If you're going between December and February, our [Korea winter skincare guide](/blog/korea-winter-skincare-for-travelers) goes further.
+
+Flying in from a humid home? [Buying Korean skincare for humid weather](/blog/buying-korean-skincare-for-humid-weather) covers what to pick for the trip back.
 
 ## Liquids and luggage space
 

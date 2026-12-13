@@ -46,6 +46,9 @@ sources:
 - name: VisitKorea (Korea Tourism Organization), Duty-free shopping and tax refund
   url: https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=140736
 internal_links:
+- /blog/pay-at-olive-young-alipayhk-grabpay-gcash-line-pay
+- /blog/olive-young-in-singapore-hong-kong-taiwan-vs-korea
+- /blog/olive-young-global-shipping-singapore-hong-kong-taiwan
 - /for/olive-young-app-english
 - /guides/olive-young-sale-guide
 - /guides/olive-young-first-time
@@ -76,6 +79,8 @@ Two lines from Olive Young itself settle the big question. Global: "This members
 
 So if your plan is "join online now, use it in Seoul later," that plan doesn't work.
 
+Live in Singapore, Hong Kong or Taiwan? Our [Olive Young at home vs in Seoul guide](/blog/olive-young-in-singapore-hong-kong-taiwan-vs-korea) shows where you can buy Olive Young's edit near you.
+
 ## Korea stores: can tourists join the in-store membership?
 
 Honest answer: we couldn't verify it for this post. Olive Young Korea's and CJ ONE's own sites block automated readers, so we couldn't open their current terms, and we won't guess at sign-up rules.
@@ -85,6 +90,8 @@ What we can tell you:
 - **You can still pay and get the refund without one.** Membership is a loyalty program, not an entry ticket.
 - **You don't need membership for the tax refund.** The official conditions are your passport, a stay under six months, and a receipt of 15,000 won or more ([VisitKorea](https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=140736)). Details in our [Olive Young tax refund guide](/blog/olive-young-tax-refund).
 - **The Korean app is a separate thing.** Our [guide to the Olive Young app in English](/for/olive-young-app-english) covers what it does and what visitors run into, including reports that its membership features need a Korean phone number.
+
+Want to pay with a wallet from home? See [paying at Olive Young with AlipayHK, GrabPay, GCash or LINE Pay](/blog/pay-at-olive-young-alipayhk-grabpay-gcash-line-pay).
 
 If the cashier asks "멤버십 있으세요?" (membeosip isseuseyo, "do you have a membership?"), it's fine to say no. Our [sale guide](/guides/olive-young-sale-guide) notes that some app coupons in Korea are tied to the Korean membership, so that one discount layer may not be open to you; the shelf price and the tax refund still are.
 
@@ -138,6 +145,8 @@ For a short trip, put your energy here instead:
 4. **Buying the right thing.** A discount on a product that doesn't suit your skin is still money lost. When the product is all Hangul, [Kotiful](https://kotiful.app/?utm_source=blog&utm_medium=organic&utm_campaign=olive-young-membership-for-tourists) scans the product with your iPhone camera and shows the ingredients in English.
 
 **When membership is worth it:** if you'll keep buying online after the trip. Live outside the US? Global's free tier costs nothing and the app bonus is decent. Live in the US? The US program's points work in US stores and online for two years.
+
+Ordering from Olive Young Global to Singapore, Hong Kong, Taiwan, Malaysia or the Philippines? Our [Olive Young Global shipping guide](/blog/olive-young-global-shipping-singapore-hong-kong-taiwan) covers shipping, the free-shipping line and tax for each.
 
 ## FAQ
 

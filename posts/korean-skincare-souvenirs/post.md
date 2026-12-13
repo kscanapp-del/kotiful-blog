@@ -45,6 +45,8 @@ sources:
 - name: 'Kotiful catalog facts: 6,930 in-stock scored Olive Young skincare products (2026-12-11; method in our low-irritation fragrance post)'
   url: https://kotiful.app/blog/low-irritation-korean-skincare-fragrance
 internal_links:
+- /blog/olive-young-own-brands-list
+- /blog/olive-young-in-singapore-hong-kong-taiwan-vs-korea
 - /blog/incheon-airport-duty-free-vs-olive-young
 - /guides/olive-young-shopping-list
 - /blog/olive-young-for-men
@@ -79,6 +81,8 @@ The logic is simple. A gift should ask nothing of the person: no routine change,
 
 For the gift tier, our list of [Korean sheet masks](/best/korean-sheet-mask) is a good place to start.
 
+Buying for someone in Singapore, Hong Kong or Taiwan? Check our [Olive Young at home vs in Seoul guide](/blog/olive-young-in-singapore-hong-kong-taiwan-vs-korea) to see what they can already buy near them.
+
 ## Why can't you just pick something gentle?
 
 Because you can't test it for them. When dermatologists suggest testing a new product, the American Academy of Dermatology describes applying it to a small spot "twice daily for seven to 10 days" ([AAD](https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products)). Your friend can do that. You can't do it on their behalf at the till.
@@ -112,6 +116,8 @@ Buying for a team? A few rules of thumb:
 - **Budget by person, not by basket.** Decide what you'll spend per coworker before you start, so the gift pile doesn't eat your own shopping.
 
 We don't quote prices here because they change with every sale. For your own basket, our [Olive Young shopping list](/guides/olive-young-shopping-list) covers what's worth buying for yourself.
+
+Our [Olive Young own brands list](/blog/olive-young-own-brands-list) explains which labels on the shelf belong to Olive Young itself.
 
 ## Add a one-line note in English
 

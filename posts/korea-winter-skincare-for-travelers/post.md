@@ -41,6 +41,7 @@ sources:
 - name: Asia Business Daily, foreign visitors in January 2026 (KTO statistics, 2026-02-27)
   url: https://view.asiae.co.kr/en/article/2026022712273492545
 internal_links:
+- /blog/buying-korean-skincare-for-humid-weather
 - /for/olive-young-dry-skin
 - /blog/low-irritation-korean-skincare-fragrance
 - /blog/korean-skincare-for-eczema-prone-skin
@@ -105,6 +106,8 @@ Planning to try a Korean sunscreen while you're there? See [Korean vs US version
 Bring a travel size of the moisturizer your skin already tolerates. You'll want it on night one, after the flight, before you've found a store.
 
 Then, if you need something richer, buy it in Korea. Just add it on its own. The AAD's advice for [testing a new product](https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products) is a small spot "twice daily for seven to 10 days," so a trip is not the time to swap your whole routine at once.
+
+Taking a winter cream home to a humid city? Our guide to [buying Korean skincare for humid weather](/blog/buying-korean-skincare-for-humid-weather) covers the texture words to look for.
 
 Small things worth carrying from home: lip balm and hand cream, since you'll need both on day one. Our [packing guide for Korea](/blog/what-skincare-to-pack-for-korea) has the full pack-or-buy table.
 

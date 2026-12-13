@@ -45,6 +45,7 @@ sources:
 - name: The Korea Times, Olive Young's 2026 sales to foreign customers top $727 mil. by Aug. (2026-08-31)
   url: https://koreatimes.co.kr/business/companies/20260831/olive-youngs-2026-sales-to-foreign-customers-top-727-mil-by-aug
 internal_links:
+- /blog/pay-at-olive-young-alipayhk-grabpay-gcash-line-pay
 - /blog/korean-skincare-souvenirs
 - /guides/olive-young-first-time
 - /guides/olive-young-sale-guide
@@ -92,6 +93,8 @@ Three limits apply, per VisitKorea and Korea's tax refund decree ([the version i
 | Total instant refunds for the whole trip | Spending of no more than 5,000,000 won |
 
 How it feels in practice: you hand over your passport with your basket, staff process it as a tax-free sale, and your total drops before you pay. No airport queue for that receipt.
+
+Paying with AlipayHK, Touch 'n Go, GCash or LINE Pay? Our [guide to home wallets at Olive Young](/blog/pay-at-olive-young-alipayhk-grabpay-gcash-line-pay) covers what each wallet says, and what to ask about the refund.
 
 Olive Young has designated 151 stores nationwide as key locations for foreign tourists, [the Korea Times reported](https://koreatimes.co.kr/business/companies/20260831/olive-youngs-2026-sales-to-foreign-customers-top-727-mil-by-aug) in August 2026. That doesn't mean only those stores do refunds; it means they're set up for visitors. If you're shopping in a small neighborhood branch, ask before the cashier starts scanning.
 

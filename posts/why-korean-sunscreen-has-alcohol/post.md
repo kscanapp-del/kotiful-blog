@@ -58,6 +58,7 @@ sources:
 - name: MFDS via Korea.kr, how to choose and use sunscreen (2026-06-05)
   url: https://www.korea.kr/news/healthView.do?newsId=148965990
 internal_links:
+- /blog/korean-sunscreen-water-resistant-meaning
 - /best/alcohol-free-korean-sunscreen
 - /guides/korean-sunscreen-guide
 - /ingredients/fragrance
@@ -180,6 +181,8 @@ Save this for your next Olive Young run:
 4. **Ignore 세테아릴알코올, 세틸알코올, 스테아릴알코올** if ethanol and alcohol denat are your only concern. Different ingredients.
 5. **Look for 향료 (hyangnyo), fragrance.** The [KCIA dictionary](http://kcia.or.kr/cid/search/ingd_view.php?no=4852) lists it as Fragrance / Parfum.
 6. **Remember: listed isn't the same as "too much," or "you'll react."**
+
+Heading to the beach or the pool? Our [water-resistant Korean sunscreen guide](/blog/korean-sunscreen-water-resistant-meaning) explains the Korean water-resistance words.
 
 Doing this on a tiny tube in Korean is the hard part. Kotiful can do the reading for you: add alcohol denat or fragrance to your avoid list, point your iPhone at the product, and it [flags the match in English](https://kotiful.app/skincare-ingredient-checker?utm_source=blog&utm_medium=organic&utm_campaign=why-korean-sunscreen-has-alcohol).
 
